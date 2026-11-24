@@ -46,10 +46,8 @@ def build_page():
         '<gallery mode="packed" heights="100px" style="margin:1em 0em;">'
     ]
 
-    for aid in data:
-        if aid == 'all':
-            continue
-
+    for aid in data['all']:
+        aid = str(aid)
         event = data[aid]['group_name']
         if event in fix_event:
             event = fix_event[event]

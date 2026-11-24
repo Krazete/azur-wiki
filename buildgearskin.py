@@ -25,6 +25,9 @@ ignorelist = [
     'Manjuu Star (Fighter)',
     'Manjuu Star (Bomber)',
     '优米雅设备芙米拉占坑',
+    'Angel\'s Wings (Torpedo Bomber)',
+    'Angel\'s Wings (Fighter)',
+    'Angel\'s Wings (Dive Bomber)',
 ]
 
 def init_skin():

@@ -2733,6 +2733,7 @@
 {{ShipDisplay|5|Belfast|CL|Kai|Belfast (Retrofit)||1|DYN}}
 {{ShipDisplay|5|Sirius|CL|Wedding|Alba Sirius||1||507}}
 {{ShipDisplay|5|Scylla|CL|Wedding|Pure Promise Amidst a Sea of Flowers||1||530}}
+{{ShipDisplay|5|Cleopatra|CL|Summer2|Trial of Refreshing Blessings|{{Gem}} 1030|1|DYN|610}}
 {{ShipDisplay|5|Superb|CL||'''Construction'''}}
 {{ShipDisplay|5|Superb|CL|Hospital|Superb Dentistry|{{Gem}} 980|1|DYN|138}}
 {{ShipDisplay|6|Tiger|CL||'''Construction'''}}
@@ -2786,6 +2787,7 @@
 {{ShipDisplay|6|Götz von Berlichingen|BB||'''Construction'''}}
 {{ShipDisplay|6|Götz von Berlichingen|BB|Summer|Rapture Beneath the Blood Moon|{{Gem}} 1260|1|L2D|149}}
 {{ShipDisplay|6|Fritz Rumey|CV|RaceQueen|Verabredung in the Night Breeze|{{Gem}} 1000|1|L2D|161}}
+{{ShipDisplay|4|U-556|SS|Travel|Little Imp's Premium Parfait||1||194}}
 {{ShipDisplay|6|U-2501|SS||'''Construction'''}}
 {{ShipDisplay|6|U-2501|SS|Summer|Treasure Behind the Water Curtain|{{Gem}} 1180|1|L2D|193}}
 {{ShipDisplay|5|Roon|CA|Casual|Enticement in the Indigo Darkness|{{Gem}} 880|1||193}}
@@ -2798,6 +2800,12 @@
 {{ShipDisplay|5|Leonardo da Vinci|SS|Theme Park|Swinging Inventor Girl|{{Gem}} 880|1||665}}
 {{ShipDisplay|5|Marco Polo|BB|Theme Park|Ambitious Showcase|{{Gem}} 980|1|DYN|665}}
 {{ShipDisplay|6|Napoli|CA|Hospital|Lost White Bird|{{Gem}} 1180|1|L2D|138}}
+{{ShipDisplay|5|Molotov|CL||'''Construction'''}}
+{{ShipDisplay|5|Molotov|CL|Summer|A Vacation Worth Every Last Point|{{Gem}} 1260|1|L2D|610}}
+{{ShipDisplay|5|Sinop|BB||'''Construction'''}}
+{{ShipDisplay|5|Sinop|BB|Summer|Rippling Delusions|{{Gem}} 980|1|DYN|164}}
+{{ShipDisplay|4|Imperatritsa Mariya|BB||'''Construction'''}}
+{{ShipDisplay|4|Imperatritsa Mariya|BB|Summer|Swaying Emotions|{{Gem}} 780|1|DYN|180}}
 {{ShipDisplay|4|L'Intrépide|DD||'''Construction'''}}
 {{ShipDisplay|4|L'Intrépide|DD|Theme Park|Blazing Dash!|{{Gem}} 900|1|DYN|159}}
 {{ShipDisplay|4|Émile Bertin|CL|Fairy Tale|Éclat Magique||1||159}}
@@ -2854,6 +2862,7 @@
 {{ShipDisplay|4|Riyala Bey|IXm|RPG|Angelic Idol☆in Training|{{Gem}} 800|1||120}}
 {{ShipDisplay|5|Bristol META|DD||'''Construction'''}}
 {{ShipDisplay|4|Soobrazitelny META|DD||'''Construction'''}}
+{{ShipDisplay|4|Kersaint META|DD||'''Construction'''}}
 {{ShipDisplay|4|Königsberg META|CL||'''Construction'''}}
 {{ShipDisplay|4|Nürnberg META|CL||'''Construction'''}}
 {{ShipDisplay|5|Elbe META|CVL||'''Construction'''}}
