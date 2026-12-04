@@ -2731,6 +2731,7 @@
   201355    6  133      yanusi_7                         JanusSummer
   201400    0    0      congmang                         Hasty
   201401   29  177      congmang_2                       HastySpooky
+  202042   19  322      daiduo_3                         DidoFairy Tale
   202129 9997    0      beierfasite_g                    BelfastKai
   202208 9998  507      tianlangxing_h                   SiriusWedding
   202338 9998  530      sikula_h                         ScyllaWedding
@@ -2755,6 +2756,7 @@
   301190    0    0      tianjinfeng                      Amatsukaze
   301191   29  602      tianjinfeng_2                    AmatsukazeSpooky
   301192   29  602      tianjinfeng_3                    AmatsukazeSpookyForm2
+  301296   19  493      daofeng_8                        ShimakazeFairy Tale2
   301898 9998  126      chuyue_h                         HatsuzukiWedding
   303210    0    0      yunxian_younv                    Unzen-chan
   304090    0    0      antu                             Azuchi

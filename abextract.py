@@ -20,10 +20,12 @@ outpaths = {
 
 iconnames = {
     'activitymedal': 'AlbumSticker {}',
+    'chatframe4display': 'ChatBox {}',
     'collectionfileillustration': 'Collectfile {}',
     'combatuistyle': 'BattleUI {}',
     'equips': 'EquipSkinIcon {}', # revert for non-skin gear
     'furnitureicon': 'FurnIcon {}',
+    # 'iconframe4display': 'Chat Frame {}', # not standard yet; just id currently
     'mangapic': 'Manga {}',
     'medalalbum': 'Album {} (EVENT)',
     'skillicon': 'Skill {}',
@@ -32,6 +34,9 @@ iconnames = {
 }
 
 regexsubs = {
+    'gallerypic': {
+        r'^gallerypic_loading_award(\d+)$': 'GalleryPicAward\g<1>'
+    },
     # 'islandfurnitureicon': {
     #     r'^furniture_(\d+)$': 'IslandFurnIcon \g<1>'
     # },
@@ -57,15 +62,19 @@ shipassets = {
 
 ignored = [ # only directories of depth 1-2
     'activityuitable',
+    'actremastermapbtn',
+    'actremastermapbtn_mellow',
     'aircrafticon',
     'artresource',
     'backyardtheme',
+    'buildingbg',
     'buildpainting',
     'bulletall',
     'chapter', # battle bg objects
     'char', # chibi spine models
     'chargo',
     'clutter',
+    'collectionfiletitle',
     'coreactivityuitable', # menu text graphics
     'cue', # voice audio
     'dorm3d', # 3d models
@@ -97,6 +106,7 @@ ignored = [ # only directories of depth 1-2
     'sfurniture',
     'shipdesignicon',
     'shopbanner',
+    'shopbanner_remaster',
     'shopbanner_text',
     'shoppainting',
     'spineitem',

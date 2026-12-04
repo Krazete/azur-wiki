@@ -1231,7 +1231,7 @@
 {{ShipDisplay|4|Houshou|CVL||'''Construction'''}}
 {{ShipDisplay|4|Houshou|CVL|Festival|The Dream of the Autumn Pillow||1}}
 {{ShipDisplay|5|Zuihou|CVL||'''Construction'''}}
-{{ShipDisplay|5|Zuihou|CVL|Theme Park|Joy Comes on Fledgling Wings|{{Gem}} 900|1||181}}
+{{ShipDisplay|5|Zuihou|CVL|Theme Park|Joy Comes on Fledgling Wings|{{Gem}} 900|||181}}
 {{ShipDisplay|3|Shouhou|DD||'''Construction'''}}
 {{ShipDisplay|3|Shouhou|DD|Halloween|Patrolling Witch|{{Gem}} 600}}
 {{ShipDisplay|3|Shouhou|DD|Kai|Shouhou (Retrofit)||1}}
@@ -2730,6 +2730,7 @@
 {{ShipDisplay|5|Janus|DD|Summer|Shimmering Splashes Above the Clouds|{{Gem}} 1260|1|L2D|133}}
 {{ShipDisplay|4|Hasty|DD||'''Construction'''}}
 {{ShipDisplay|4|Hasty|DD|Spooky|Sleepless Dollhouse|{{Gem}} 780|1||177}}
+{{ShipDisplay|5|Dido|CL|Fairy Tale|White-Winged Prayer||1|DYN|322}}
 {{ShipDisplay|5|Belfast|CL|Kai|Belfast (Retrofit)||1|DYN}}
 {{ShipDisplay|5|Sirius|CL|Wedding|Alba Sirius||1||507}}
 {{ShipDisplay|5|Scylla|CL|Wedding|Pure Promise Amidst a Sea of Flowers||1||530}}
@@ -2754,6 +2755,7 @@
 {{ShipDisplay|5|Amatsukaze|DD||'''Construction'''}}
 {{ShipDisplay|5|Amatsukaze|DD|Spooky|The Fox Spirit Descends On Heavenly Winds|{{Gem}} 1100|1|DUAL|602}}
 {{ShipDisplay|5|Amatsukaze|DD|SpookyForm2|The Fox Spirit Descends On Heavenly Winds||1|DUAL|602}}
+{{ShipDisplay|6|Shimakaze|DD|Fairy Tale2|Summoned by Angel of Love||1|DYN|493}}
 {{ShipDisplay|5|Hatsuzuki|DD|Wedding|Red Bridge of Fate||1||126}}
 {{ShipDisplay|4|Unzen-chan|CA||'''Construction'''}}
 {{ShipDisplay|6|Azuchi|BC||'''Construction'''}}

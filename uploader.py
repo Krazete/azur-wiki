@@ -81,6 +81,7 @@ patterns = {
     r'/bg/Skin BG': '[[Category:Skin Backgrounds]]',
     r'/bg/Memory .+ Background \d+\.png': '[[Category:Memory backgrounds]]',
     r'/bg/Memory .+ CG \d+\.png': '[[Category:Memory artwork]]',
+    r'/chatframe4display/': '[[Category:Chat styles]]', # TODO; not definite yet
     r'/collectionfileillustration/': '[[Category:Collection Archives images]]',
     r'/combatuistyle/': '[[Category:Battle UI previews]]',
     r'/commanderhrz/': '[[Category:Meowfficer images]]',
@@ -91,8 +92,10 @@ patterns = {
     r'/emoji': '[[Category:Chat stickers]]',
     r'/equips/EquipSkinIcon': '[[Category:Equipment Skins]]',
     r'/equips/\d+\.png': '[[Category:EQUIPMENTTYPE]]',
+    r'/gallerypic/': '[[Category:Gallery Artwork]]', # only if it's exclusive to the gallery
     r'/gamehallicon/': '[[Category:Arcade banners]]',
     r'/iconframe/': '[[Category:Portrait frames]]',
+    r'/iconframe4display/': '[[Category:Portrait frames]]',
     r'/islandskillicon/': '[[Category:Island Planner icons]]',
     r'/levelmap/': '[[Category:Campaign]]',
     r'/loadingbg/': '[[Category:Loading Screens]]',
