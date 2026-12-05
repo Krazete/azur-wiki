@@ -34,6 +34,15 @@ hardsubs = {
     # '146': 'Richard Archives I',
 }
 
+nopics = [
+    '15004',
+    '15105',
+]
+
+contentfix = {
+    14602: '————————Confidentiality Level: III————————\nSubject: Col. John Archer\nOccupation: Captain of the Enterprise\n–Resume–\n......\n06/■■: Graduated from Annapolis Naval Academy in June.\n08/■■: Assigned as a naval pilot to the ■■■■ Squadron in PH Port.\n......\n02/■■: Transferred to San Diego Naval Base as Commander of the ■■■■ Squadron. Married Kayla Archer that same year, with whom he now has two sons, Collin Archer and Ryan Archer.\n......\n06/■■: Completed naval nuclear power training program.\n12/■■: Appointed as Commanding Officer of the nuclear-powered aircraft carrier CV-■■.\n09/■■: Appointed Chief of Staff of the Mediterranean Regional Fleet.\n02/■■: Appointed as Captain of the aircraft carrier "Enterprise," where he continues to serve to this day.\n––Analysis––\nBased on test results, though all metrics fell within normal values, some areas demonstrated clear deviations though within normal value ranges.\nInterview with the subject indicated that these changes likely resulted from forced changes in dietary habits, irregular lifestyle patterns, and workplace stress. If necessary, adequate leave is recommended.\n––Suggestions––\nNo special monitoring or intervention required.\n––Conclusions––\nJohn Archer has passed the routine psychological evaluation and is able to continue working.\n\nPhysician Signature: _______________\nDermot Lambert',
+}
+
 def init_collection():
     for suffix in ['group', 'template']:
         with open(root + 'EN/ShareCfg/world_collection_file_{}.json'.format(suffix), 'r', encoding='utf-8') as fp:
@@ -67,10 +76,18 @@ def build_page():
             lines += ['==== {} ===='.format(idname), '']
             # picPresent = False
             if child['pic']:
-                 lines += ['[[File:Collectfile {0}.png|thumb|alt={1}|{1}]]'.format(child['pic'], idname), '']
-                #  picPresent = True
+                if child['pic'] in nopics:
+                    print('Skipping: Collectfile {}.png'.format(child['pic']))
+                else:
+                    lines += ['[[File:Collectfile {0}.png|thumb|alt={1}|{1}]]'.format(child['pic'], idname), '']
+                    #  picPresent = True
             if child['subTitle'] and child['subTitle']:
                 lines += ['<tt>{}</tt>'.format(child['subTitle']), '']
+            if cid in contentfix:
+                if child.get('content'):
+                    print('Content exists for ID {}; you may remove it from the fix list.'.format(cid))
+                else:
+                    child['content'] = contentfix[cid]
             lines.append(re.sub('\n', '<br>', child['content']))
             # lines.append('<div style="clear: both;"></div>' if picPresent else '')
             lines.append('')
