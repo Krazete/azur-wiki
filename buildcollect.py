@@ -77,7 +77,7 @@ def build_page():
             # picPresent = False
             if child['pic']:
                 if child['pic'] in nopics:
-                    print('Skipping: Collectfile {}.png'.format(child['pic']))
+                    print('Skipping: Collectfile {}.png ({}; {})'.format(child['pic'], tabtitle[:-1], idname))
                 else:
                     lines += ['[[File:Collectfile {0}.png|thumb|alt={1}|{1}]]'.format(child['pic'], idname), '']
                     #  picPresent = True
