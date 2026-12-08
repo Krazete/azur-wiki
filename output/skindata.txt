@@ -39,7 +39,7 @@
   101174 9999    0      lafei_5                          LaffeyCoCo
   101175    9  113      lafei_8                          LaffeyCasual
   101176   11  120      lafei_6                          LaffeyIdol
-  101177   20  109      lafei_9                          LaffeyHome Relaxation
+  101177   20  109      lafei_9                          LaffeyBluray2
   101178 9998    0      lafei_h                          LaffeyWedding
   101179 9997    0      lafei_g                          LaffeyKai
   101240    0    0      ximusi                           Sims
@@ -319,7 +319,7 @@
   105201    3  165      alabama_2                        AlabamaSpring
   105202   20  319      alabama_3                        AlabamaHome Relaxation
   106010    0    0      changdao                         Long Island
-  106011   20    0      changdao_2                       Long IslandHome Relaxation
+  106011   20    0      changdao_2                       Long IslandBilibili
   106013    8  119      changdao_3                       Long IslandHalloween
   106014   23  169      changdao_4                       Long IslandWork
   106015    3  152      changdao_5                       Long IslandSpring

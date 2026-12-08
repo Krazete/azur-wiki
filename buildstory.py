@@ -114,7 +114,10 @@ def parse_scripts(scripts, lang, defaultTb):
                 actorname = getwikiname(actorname, lang)
             actorname = actorname.strip()
         if not actorname and skinnameEN != skinname:
-            actorname = skinname.split('/')[0]
+            if 'Angel Paratroopers' in skinnameEN:
+                actorname = skinname
+            else:
+                actorname = skinname.split('/')[0]
         actortext = script.get('say', '').strip()
         actortext = re.sub('\[', '【', actortext)
         actortext = re.sub('\]', '】', actortext)
@@ -208,7 +211,7 @@ def parse_scripts(scripts, lang, defaultTb):
         skinnameEN = skinnameEN.replace(':', '').strip() # for arbiters
         actorname = actorname.replace(':', '').strip() # for arbiters
         actorname = re.sub(r'<.+?>', '', actorname) # remove styling
-        actortext = actortext.replace('=', '&#61;') # prevent named parameters
+        actortext = re.sub(r'<.+?=.+?>(.+?)</.+?>', '\g<1>', actortext).replace('=', '&#61;') # remove styling and prevent named parameters
 
         if skinname and not paintingname.endswith('_hei'):
             if actorname == 'LEAVEBLANK':
@@ -269,8 +272,9 @@ def build_memory(gid):
         ]
         for i, mid in enumerate(group['memories']):
             memory = book['memory'][lang][str(mid)]
+            number = memory['number'] if memory['number'] else i + 1
             linestart = [
-                'Chapter {}='.format(i + 1),
+                'Chapter {}='.format(number),
                 '{{Story',
                 '| Title = {}'.format(denamecode(memory['title'], lang).strip()),
                 '| Unlock = {}'.format(denamecode(memory['condition'], lang).strip()),
@@ -505,6 +509,7 @@ bgnames = {
     'youyingmicheng': 'Tales of the Paranormal',
     'wuaihuilang': 'Tempesta and the Corridor of Fog',
     '2.5ds': 'It\'s Showtime! Angels\' Azur Stage - Club Exhibition',
+    'zhenlixueyuan': 'The Transfer Student of Veritas Academy',
     # Project Identity
     'project_tb': 'Project Identity TB',
     'project_oceana': 'Project Identity Oceana',

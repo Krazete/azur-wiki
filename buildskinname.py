@@ -164,6 +164,8 @@ fixes = {
     'hdn302_2': {'type': 'Collab'}, # White Heart
     'hdn402_2': {'type': 'Collab'}, # Green Heart
     'shuixingjinian_4': {'type': 9}, # Pamiat' Merkuria
+    'changdao_2': {'type': 'Bilibili'}, # Long Island
+    'lafei_9': {'type': 'Bluray2'}, # Laffey
     'suweiaitongmeng': {'type': 'Original2'},
     'dahuangfeng_dark_shadow': {'type': 'OriginalShadow'},
     'luoma_4': {'type': 6},

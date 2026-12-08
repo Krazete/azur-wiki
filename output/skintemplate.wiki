@@ -38,7 +38,7 @@
 {{ShipDisplay|4|Laffey|BB|CoCo|Bunny Clerk?|{{Gem}} 700}}
 {{ShipDisplay|4|Laffey|BB|Casual|Picnic Adventure?||1||113}}
 {{ShipDisplay|4|Laffey|BB|Idol|Bunny Idol @Unmotivated|{{Gem}} 800|||120}}
-{{ShipDisplay|4|Laffey|BB|Home Relaxation|Sleep to Clean Another Day||1||109}}
+{{ShipDisplay|4|Laffey|BB|Bluray2|Sleep to Clean Another Day||1||109}}
 {{ShipDisplay|4|Laffey|BB|Wedding|White Rabbit's Oath||1}}
 {{ShipDisplay|4|Laffey|BB|Kai|Laffey (Retrofit)||1}}
 {{ShipDisplay|3|Sims|DD||'''Construction'''}}
@@ -318,7 +318,7 @@
 {{ShipDisplay|5|Alabama|BB|Spring|Untarnished Silver, Silken Gold|{{Gem}} 880|||165}}
 {{ShipDisplay|5|Alabama|BB|Home Relaxation|Through Your Lens, My Everything|{{Gem}} 980|1|DYN|319}}
 {{ShipDisplay|3|Long Island|CVL||'''Construction'''}}
-{{ShipDisplay|3|Long Island|CVL|Home Relaxation|Long Island - Indoor Slacker||1}}
+{{ShipDisplay|3|Long Island|CVL|Bilibili|Long Island - Indoor Slacker||1}}
 {{ShipDisplay|3|Long Island|CVL|Halloween|Long Island's Spooky Stream|{{Gem}} 780|1||119}}
 {{ShipDisplay|3|Long Island|CVL|Work|Ghostly Receptionist||1||169}}
 {{ShipDisplay|3|Long Island|CVL|Spring|Bring On the Red Envelopes!||1||152}}
