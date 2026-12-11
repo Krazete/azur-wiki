@@ -34,6 +34,9 @@ iconnames = {
 }
 
 regexsubs = {
+    'bg': {
+        r'^star_level_bg_(.+)$': 'Skin BG \g<1>'
+    },
     'gallerypic': {
         r'^gallerypic_loading_award(\d+)$': 'GalleryPicAward\g<1>'
     },
@@ -102,6 +105,7 @@ ignored = [ # only directories of depth 1-2
     'orbit',
     'painting',
     'paintingface',
+    'plane',
     'scenes',
     'sfurniture',
     'shipdesignicon',

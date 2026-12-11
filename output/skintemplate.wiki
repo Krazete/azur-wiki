@@ -2842,6 +2842,7 @@
 {{ShipDisplay||Azuchi.|| NPC|Azuchi.||1}}
 {{ShipDisplay||Ormrinn Langi||Shadow|？？？||1}}
 {{ShipDisplay||nichao||Shadow|？？？||1}}
+{{ShipDisplay||Clemenceau META|| NPC|Clemenceau META||1}}
 {{ShipDisplay|6|Mogador|DD|Summer2|Diving for Desire|{{Gem}} 1680|1|DUAL|611}}
 {{ShipDisplay|6|Mogador|DD|Summer2Form2|Diving for Desire||1|DUAL}}
 {{ShipDisplay|5|Algérie|CA|Maid|The Strict Maid Isn't So Strict||1||501}}
@@ -2865,6 +2866,7 @@
 {{ShipDisplay|5|Bristol META|DD||'''Construction'''}}
 {{ShipDisplay|4|Soobrazitelny META|DD||'''Construction'''}}
 {{ShipDisplay|4|Kersaint META|DD||'''Construction'''}}
+{{ShipDisplay|5|Le Terrible META|DD||'''Construction'''}}
 {{ShipDisplay|4|Königsberg META|CL||'''Construction'''}}
 {{ShipDisplay|4|Nürnberg META|CL||'''Construction'''}}
 {{ShipDisplay|5|Elbe META|CVL||'''Construction'''}}

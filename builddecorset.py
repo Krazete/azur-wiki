@@ -5,7 +5,13 @@ from argparse import ArgumentParser
 from root import root
 
 decorset = {}
-ignorelist = []
+ignorelist = [
+    '台阶（活动场景用）',
+    '画像墙（活动场景用）',
+    '玻璃帷幕（活动场景用）',
+    '下楼梯（活动场景用）',
+    '壁龛（活动场景用）',
+]
 
 def init_decorset(lang):
     '''Initializes `decor` and `decoritem` objects with JSON files downloaded from AzurLaneData repo.'''
@@ -256,5 +262,5 @@ if __name__ == '__main__':
         alw = signin()
         html = alw.pages['Decorations'].text()
         section = html.split('== Furniture without Set ==')[1].split('== List of Furniture Sets ==')[0]
-        ignorelist = re.findall('\n\|\s*(.+?)\s*\|', section)
+        ignorelist += re.findall('\n\|\s*(.+?)\s*\|', section)
         build_decorset('0', args.endbar)

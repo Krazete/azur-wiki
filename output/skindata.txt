@@ -2843,6 +2843,7 @@
   900562    0    0 NPC  npcantu_2                        Azuchi. NPC
   900563    0    0 NPC  changshehao_hei                  Ormrinn LangiShadow
   900564    0    0 NPC  nichao_hei                       nichaoShadow
+  900565    0    0 NPC  npckelaimengsuo_alter            Clemenceau META NPC
   901073    6  611      mojiaduoer_4                     MogadorSummer2
   901074    6    0      mojiaduoer_5                     MogadorSummer2Form2
   903023   17  501      aerjiliya_4                      AlgérieMaid
@@ -2866,6 +2867,7 @@
  9701120    0    0      bulisituoer_alter                Bristol META
  9701130    0    0      lingmin_alter                    Soobrazitelny META
  9701140    0    0      kaiersheng_alter                 Kersaint META
+ 9701150    0    0      kebu_alter                       Le Terrible META
  9702120    0    0      kenisibao_alter                  Königsberg META
  9702130    0    0      niulunbao_alter                  Nürnberg META
  9706050    0    0      yibei_alter                      Elbe META
