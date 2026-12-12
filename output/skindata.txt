@@ -37,7 +37,7 @@
   101172    2  101      lafei_3                          LaffeyNew Year
   101173    3  102      lafei_4                          LaffeySpring
   101174 9999    0      lafei_5                          LaffeyCoCo
-  101175    9  113      lafei_8                          LaffeyCasual
+  101175    9  113      lafei_8                          LaffeyBluray
   101176   11  120      lafei_6                          LaffeyIdol
   101177   20  109      lafei_9                          LaffeyBluray2
   101178 9998    0      lafei_h                          LaffeyWedding
@@ -69,7 +69,7 @@
   101300    0    0      jiejinsi                         Jenkins
   101301    1  125      jiejinsi_3                       JenkinsChristmas
   101310    0    0      nigulasi                         Nicholas
-  101311   15    0      nigulasi_2                       NicholasHospital
+  101311   15    0      nigulasi_2                       NicholasNurse
   101312    1  100      nigulasi_3                       NicholasChristmas
   101313    6  133      nigulasi_4                       NicholasSummer
   101314    4  103      nigulasi_5                       NicholasSchool
@@ -145,7 +145,7 @@
   102090    0    0      kelifulan                        Cleveland
   102091    8    0      kelifulan_2                      ClevelandHalloween
   102092    7  107      kelifulan_3                      ClevelandParty
-  102093    9  118      kelifulan_4                      ClevelandCasual
+  102093    9  118      kelifulan_4                      ClevelandRoadtrip
   102094    2  126      kelifulan_5                      ClevelandNew Year
   102095 9999  149      kelifulan_6                      ClevelandTravel
   102096    7  146      kelifulan_7                      ClevelandParty2
@@ -184,7 +184,7 @@
   102220    0    0      shenghuan                        San Juan
   102221    7  146      shenghuan_2                      San JuanParty
   102230    0    0      bominghan                        Birmingham
-  102231    4  103      bominghan_2                      BirminghamSchool
+  102231    4  103      bominghan_2                      BirminghamCasual
   102232    3  144      bominghan_4                      BirminghamSpring
   102233    6  133      bominghan_3                      BirminghamSummer
   102234   17  321      bominghan_5                      BirminghamMaid
@@ -202,7 +202,7 @@
   102270    0    0      mabuerheide                      Marblehead
   102271   13    0      mabuerheide_2                    MarbleheadSport
   102272    1 1102      mabuerheide_3                    MarbleheadChristmas
-  102273    3  144      mabuerheide_4                    MarbleheadSpring
+  102273    3  144      mabuerheide_4                    MarbleheadFestival
   102274    4  147      mabuerheide_5                    MarbleheadSchool
   102290    0    0      boyixi                           Boise
   102291   16  145      boyixi_2                         BoiseBunny
@@ -235,7 +235,7 @@
   103090    0    0      kunxi                            Quincy
   103091    6  106      kunxi_2                          QuincySummer
   103100    0    0      wensensi                         Vincennes
-  103101   20    0      wensensi_3                       VincennesHome Relaxation
+  103101   20    0      wensensi_3                       VincennesSleepy
   103102    4  103      wensensi_2                       VincennesSchool
   103110    0    0      weiqita                          Wichita
   103111    7  135      weiqita_2                        WichitaParty
@@ -351,7 +351,7 @@
   107060    0    0      qiye                             Enterprise
   107061    1  100      qiye_2                           EnterpriseChristmas
   107062    3  102      qiye_3                           EnterpriseSpring
-  107063    9  118      qiye_4                           EnterpriseCasual
+  107063    9  118      qiye_4                           EnterpriseRoadtrip
   107064 9999    0      qiye_5                           EnterpriseBluray
   107065    7  135      qiye_6                           EnterpriseParty
   107066   14  132      qiye_7                           EnterpriseRaceQueen
@@ -387,12 +387,12 @@
   107160    0    0      liekexingdunii                   Lexington II
   107161   17  109      liekexingdunii_2                 Lexington IIMaid
   107170    0    0      bangkeshan                       Bunker Hill
-  107171   20  109      bangkeshan_2                     Bunker HillHome Relaxation
+  107171   20  109      bangkeshan_2                     Bunker HillCasual
   107220    0    0      duli                             Independence
   107221    4  103      duli_2                           IndependenceSchool
   107222    7  135      duli_5                           IndependenceParty
-  107223   20  109      duli_6                           IndependenceHome Relaxation
-  107224    9  108      duli_3                           IndependenceCasual
+  107223   20  109      duli_6                           IndependenceCasual
+  107224    9  108      duli_3                           IndependenceCasual2
   107229 9997    0      duli_g                           IndependenceKai
   107230    0    0      pulinsidun                       Princeton
   107231    6  106      pulinsidun_2                     PrincetonSummer
@@ -403,12 +403,12 @@
   107270    0    0      lanliii                          Langley II
   107271    6  164      lanliii_2                        Langley IISummer
   107290    0    0      badan                            Bataan
-  107291   20  109      badan_2                          BataanHome Relaxation
+  107291   20  109      badan_2                          BataanSleepy
   107300    0    0      shenghaxintuo                    San Jacinto
   107301   16  145      shenghaxintuo_2                  San JacintoBunny
   107380    0    0      xianggelila                      Shangri-La
   107381    9  110      xianggelila_2                    Shangri-LaCasual
-  107382    9    0      xianggelila_3                    Shangri-LaCasual2
+  107382    9    0      xianggelila_3                    Shangri-LaMisc
   107990    0    0      qiye_younv                       Little Enterprise
   108010    0    0      tiaoyu                           Dace
   108020    0    0      daqinghuayu                      Albacore
@@ -466,7 +466,7 @@
   201011    7  107      nvjiang_2                        AmazonParty
   201019 9997    0      nvjiang_g                        AmazonKai
   201020    0    0      akasita                          Acasta
-  201021    9    0      akasita_2                        AcastaCasual
+  201021    9    0      akasita_2                        AcastaSchool
   201022 9999  102      akasita_3                        AcastaMisc
   201023   16  145      akasita_4                        AcastaBunny
   201029 9997    0      akasita_g                        AcastaKai
@@ -502,7 +502,7 @@
   201212    6  106      biaoqiang_3                      JavelinSummer
   201213 9999    0      biaoqiang_4                      JavelinCoCo
   201214    4  103      biaoqiang_5                      JavelinSchool
-  201215   20  109      biaoqiang_7                      JavelinHome Relaxation
+  201215   20  109      biaoqiang_7                      JavelinBluray
   201216   11  120      biaoqiang_6                      JavelinIdol
   201217   24  158      biaoqiang_8                      JavelinRPG
   201218 9998    0      biaoqiang_h                      JavelinWedding
@@ -511,13 +511,13 @@
   201221   10  114      tianhou_2                        JunoFestival
   201230    0    0      xixuegui                         Vampire
   201231    3  102      xixuegui_2                       VampireSpring
-  201232   15    0      xixuegui_3                       VampireHospital
+  201232   15    0      xixuegui_3                       VampireNurse
   201233   10  114      xixuegui_4                       VampireFestival
   201234   11  120      xixuegui_5                       VampireIdol
   201235    1  125      xixuegui_6                       VampireChristmas
   201238 9998    0      xixuegui_h                       VampireWedding
   201240    0    0      qiubite                          Jupiter
-  201241   20  109      qiubite_2                        JupiterHome Relaxation
+  201241   20  109      qiubite_2                        JupiterCasual
   201250    0    0      zexi                             Jersey
   201260    0    0      wudi                             Matchless
   201261    9  113      wudi_2                           MatchlessCasual
@@ -589,13 +589,13 @@
   202150    0    0      ouruola                          Aurora
   202151    3  102      ouruola_2                        AuroraSpring
   202152    7  107      ouruola_3                        AuroraParty
-  202153    3  128      ouruola_4                        AuroraSpring2
+  202153    3  128      ouruola_4                        AuroraCollab
   202158 9998    0      ouruola_h                        AuroraWedding
   202160    0    0      feiji                            Fiji
   202161    9    0      feiji_2                          FijiCasual
   202170    0    0      yamaijia                         Jamaica
-  202171    9  105      yamaijia_2                       JamaicaCasual
-  202172    9  118      yamaijia_3                       JamaicaCasual2
+  202171    9  105      yamaijia_2                       JamaicaBike
+  202172    9  118      yamaijia_3                       JamaicaRoadtrip
   202180    0    0      beierfasite_younv                Little Bel
   202190    0    0      niukasier                        Newcastle
   202191 9999    0      niukasier_2                      NewcastleFlower
@@ -694,7 +694,7 @@
   205013    4  103      yilishabai_4                     Queen ElizabethSchool
   205014    3  144      yilishabai_5                     Queen ElizabethSpring
   205015   17  150      yilishabai_6                     Queen ElizabethMaid
-  205016    6  117      yilishabai_7                     Queen ElizabethSummer
+  205016    6  117      yilishabai_7                     Queen ElizabethBluray
   205020    0    0      yanzhan                          Warspite
   205021    1  100      yanzhan_2                        WarspiteChristmas
   205022   11  120      yanzhan_3                        WarspiteIdol
@@ -746,7 +746,7 @@
   206033    9  108      dujiaoshou_4                     UnicornCasual
   206034    2  126      dujiaoshou_5                     UnicornNew Year
   206035   11  120      dujiaoshou_6                     UnicornIdol
-  206036   20  109      dujiaoshou_7                     UnicornHome Relaxation
+  206036   20  109      dujiaoshou_7                     UnicornCasual2
   206037   15  138      dujiaoshou_8                     UnicornHospital
   206038 9998    0      dujiaoshou_h                     UnicornWedding
   206039 9997    0      dujiaoshou_g                     UnicornKai
@@ -875,7 +875,7 @@
   301121 9999    0      dian_2                           InazumaTea Party
   301122   10  114      dian_3                           InazumaFestival
   301123    7  135      dian_4                           InazumaParty
-  301124   17  172      dian_5                           InazumaTravel
+  301124   17  172      dian_5                           InazumaMaid
   301130    0    0      bailu                            Shiratsuyu
   301131   17  104      bailu_2                          ShiratsuyuMaid
   301132    3  152      bailu_3                          ShiratsuyuSpring
@@ -899,13 +899,13 @@
   301171    8    0      yangyan_2                        KagerouHalloween
   301179 9997    0      yangyan_g                        KagerouKai
   301180    0    0      buzhihuo                         Shiranui
-  301181    7  115      buzhihuo_2                       ShiranuiParty
+  301181    7  115      buzhihuo_2                       ShiranuiEvent
   301189 9997    0      buzhihuo_g                       ShiranuiKai
   301200    0    0      yefen                            Nowaki
   301210    0    0      chuchun                          Hatsuharu
   301211 9999    0      chuchun_2                        HatsuharuSnow
   301212    7  146      chuchun_3                        HatsuharuParty
-  301213   17  160      chuchun_4                        HatsuharuTravel
+  301213   17  160      chuchun_4                        HatsuharuMaid
   301219 9997    0      chuchun_g                        HatsuharuKai
   301230    0    0      ruoye                            Wakaba
   301231    1  125      ruoye_2                          WakabaChristmas
@@ -945,10 +945,10 @@
   301331    2  101      ruyue_2                          KisaragiNew Year
   301339 9997    0      ruyue_g                          KisaragiKai
   301350    0    0      maoyue                           Uzuki
-  301351   20    0      maoyue_2                         UzukiHome Relaxation
+  301351   20    0      maoyue_2                         UzukiSleepy
   301370    0    0      shuiwuyue                        Minazuki
   301380    0    0      wenyue                           Fumizuki
-  301381   20    0      wenyue_2                         FumizukiHome Relaxation
+  301381   20    0      wenyue_2                         FumizukiSleepy
   301390    0    0      changyue                         Nagatsuki
   301391   17  104      changyue_2                       NagatsukiMaid
   301410    0    0      sanriyue                         Mikazuki
@@ -969,14 +969,14 @@
   301571    2  126      chunyue_2                        HarutsukiNew Year
   301572   24  172      chunyue_3                        HarutsukiRPG
   301580    0    0      xiaoyue                          Yoizuki
-  301581   13  112      xiaoyue_2                        YoizukiSport
+  301581   13  112      xiaoyue_2                        YoizukiSchool
   301582    3  144      xiaoyue_3                        YoizukiSpring
   301590    0    0      pufeng                           Urakaze
   301591    1  100      pufeng_2                         UrakazeChristmas
   301592    4  103      pufeng_3                         UrakazeSchool
   301600    0    0      jifeng                           Isokaze
   301601    2  101      jifeng_2                         IsokazeNew Year
-  301602    4  103      jifeng_3                         IsokazeSchool
+  301602    4  103      jifeng_3                         IsokazeIdol
   301610    0    0      bangfeng                         Hamakaze
   301611    4  103      bangfeng_2                       HamakazeSchool
   301612   17  160      bangfeng_4                       HamakazeMaid
@@ -1081,10 +1081,10 @@
   302211    2  126      nengdai_2                        NoshiroNew Year
   302212    7  135      nengdai_4                        NoshiroParty
   302213    3  144      nengdai_6                        NoshiroSpring
-  302214   20  109      nengdai_5                        NoshiroHome Relaxation
+  302214   20  109      nengdai_5                        NoshiroCasual
   302215   17  150      nengdai_7                        NoshiroMaid
   302216    6  133      nengdai_3                        NoshiroSummer
-  302217    9  529      nengdai_8                        NoshiroCasual
+  302217    9  529      nengdai_8                        NoshiroCasual2
   302218 9998    0      nengdai_h                        NoshiroWedding
   302230    0    0      jiuyun                           Sakawa
   302231   17  160      jiuyun_2                         SakawaMaid
@@ -1142,7 +1142,7 @@
   303172   15  138      linggu_3                         SuzuyaHospital
   303180    0    0      xiongye                          Kumano
   303181    6  106      xiongye_2                        KumanoSummer
-  303182   20  109      xiongye_3                        KumanoHome Relaxation
+  303182   20  109      xiongye_3                        KumanoCasual
   303183   21  159      xiongye_4                        KumanoDance
   303190    0    0      yunxian                          Unzen
   303191    6  168      yunxian_2                        UnzenSummer
@@ -1150,12 +1150,12 @@
   303200    0    0      qianjian                         Asama
   303201   28  172      qianjian_2                       AsamaNinja
   304010    0    0      jingang                          Kongou
-  304011    2  101      jingang_2                        KongouNew Year
+  304011    2  101      jingang_2                        KongouFestival
   304012   15  138      jingang_3                        KongouHospital
   304013    4  103      jingang_4                        KongouSchool
   304014    6  164      jingang_5                        KongouSummer
   304020    0    0      birui                            Hiei
-  304021   20    0      birui_2                          HieiHome Relaxation
+  304021   20    0      birui_2                          HieiSleepy
   304022    3  128      birui_4                          HieiSpring
   304023    6  106      birui_5                          HieiSummer
   304030    0    0      zhenming                         Haruna
@@ -1163,7 +1163,7 @@
   304032    7  135      zhenming_3                       HarunaParty
   304033    2  143      zhenming_4                       HarunaNew Year
   304040    0    0      wudao                            Kirishima
-  304041    4  103      wudao_2                          KirishimaSchool
+  304041    4  103      wudao_2                          KirishimaEvent
   304042    9  105      wudao_3                          KirishimaCasual
   304043    2  126      wudao_4                          KirishimaNew Year
   304044    3  144      wudao_5                          KirishimaSpring
@@ -1175,7 +1175,7 @@
   304080    0    0      jingang_idol                     Kongou μ
   305010    0    0      fusang                           Fusou
   305011    3  102      fusang_2                         FusouSpring
-  305012   20  109      fusang_3                         FusouHome Relaxation
+  305012   20  109      fusang_3                         FusouCasual
   305018 9998    0      fusang_h                         FusouWedding
   305019 9997    0      fusang_g                         FusouKai
   305020    0    0      shancheng                        Yamashiro
@@ -1183,7 +1183,7 @@
   305022    1  100      shancheng_3                      YamashiroChristmas
   305023    7  107      shancheng_4                      YamashiroParty
   305024 9999    0      shancheng_7                      YamashiroAtre
-  305025    9    0      shancheng_8                      YamashiroCasual
+  305025    9    0      shancheng_8                      YamashiroBeach
   305026    4  103      shancheng_6                      YamashiroSchool
   305028 9998    0      shancheng_h                      YamashiroWedding
   305029 9997    0      shancheng_g                      YamashiroKai
@@ -1192,9 +1192,9 @@
   305040    0    0      rixiang                          Hyuuga
   305049 9997    0      rixiang_g                        HyuugaKai
   305050    0    0      changmen                         Nagato
-  305051   20  111      changmen_2                       NagatoHome Relaxation
+  305051   20  111      changmen_2                       NagatoSleepy
   305052    2  126      changmen_3                       NagatoNew Year
-  305053   20  142      changmen_4                       NagatoHome Relaxation2
+  305053   20  142      changmen_4                       NagatoCasual
   305054    7  155      changmen_5                       NagatoParty
   305055    3  152      changmen_6                       NagatoSpring
   305058 9998    0      changmen_h                       NagatoWedding
@@ -1212,7 +1212,7 @@
   305110    0    0      sanli                            Mikasa
   305111 9999  105      sanli_2                          MikasaSchool
   305112 9999  113      sanli_4                          MikasaNew Year
-  305113   20  109      sanli_5                          MikasaHome Relaxation
+  305113   20  109      sanli_5                          MikasaCasual
   305114   17  160      sanli_3                          MikasaMaid
   305115    2  129      sanli_6                          MikasaNew Year2
   305118 9998    0      sanli_h                          MikasaWedding
@@ -1237,7 +1237,7 @@
   306051    8    0      xiangfeng_2                      ShouhouHalloween
   306059 9997    0      xiangfeng_g                      ShouhouKai
   306060    0    0      longxiang                        Ryuujou
-  306061   20  109      longxiang_2                      RyuujouHome Relaxation
+  306061   20  109      longxiang_2                      RyuujouSleepy
   306062    4  103      longxiang_3                      RyuujouSchool
   306063   26  181      longxiang_4                      RyuujouTheme Park
   306070    0    0      longfeng                         Ryuuhou
@@ -1311,7 +1311,7 @@
   307172   12  154      yunlong_3                        UnryuuSpecial ExerciseForm2
   308010    0    0      i19                              I-19
   308011    4  103      i19_2                            I-19School
-  308012   20  109      i19_3                            I-19Home Relaxation
+  308012   20  109      i19_3                            I-19Sleepy
   308013   16  145      i19_4                            I-19Bunny
   308020    0    0      i26                              I-26
   308021    4  103      i26_2                            I-26School
@@ -1352,7 +1352,7 @@
   399011    2  101      yichui_2                         IbukiNew Year
   399012    7  115      yichui_3                         IbukiParty
   399013    3  127      yichui_4                         IbukiSpring
-  399014   20  109      yichui_5                         IbukiHome Relaxation
+  399014   20  109      yichui_5                         IbukiCasual
   399015    6  164      yichui_7                         IbukiSummer
   399020    0    0      chuyun                           Izumo
   399021    2  101      chuyun_2                         IzumoNew Year
@@ -1410,7 +1410,7 @@
   401250    0    0      z25                              Z25
   401251    6  106      z25_2                            Z25Summer
   401260    0    0      z26                              Z26
-  401261   20  109      z26_2                            Z26Home Relaxation
+  401261   20  109      z26_2                            Z26Casual
   401280    0    0      z28                              Z28
   401281    2  126      z28_3                            Z28New Year
   401282    7  155      z28_4                            Z28Party
@@ -1451,7 +1451,7 @@
   402062    6  133      magedebao_2                      MagdeburgSummer
   402070    0    0      aimudeng                         Emden
   402071   18  156      aimudeng_2                       EmdenVampire
-  402072    3  152      aimudeng_3                       EmdenSpring
+  402072    3  152      aimudeng_3                       EmdenFestival
   402073   23  539      aimudeng_4                       EmdenWork
   402080    0    0      aierbin                          Elbing
   402081   18  156      aierbin_2                        ElbingVampire
@@ -1478,12 +1478,12 @@
   403037   16  145      ougen_8                          Prinz EugenBunny
   403038 9998    0      ougen_h                          Prinz EugenWedding
   403040    0    0      deyizhi                          Deutschland
-  403041    7    0      deyizhi_2                        DeutschlandParty
+  403041    7    0      deyizhi_2                        DeutschlandEvent
   403042    6  106      deyizhi_3                        DeutschlandSummer
-  403043    7  115      deyizhi_4                        DeutschlandParty2
+  403043    7  115      deyizhi_4                        DeutschlandParty
   403044    3  128      deyizhi_5                        DeutschlandSpring
   403050    0    0      sipeibojue                       Admiral Graf Spee
-  403051    4  103      sipeibojue_2                     Admiral Graf SpeeSchool
+  403051    4  103      sipeibojue_2                     Admiral Graf SpeeEvent
   403052    9    0      sipeibojue_3                     Admiral Graf SpeeCasual
   403053    7  115      sipeibojue_4                     Admiral Graf SpeeParty
   403054   11  120      sipeibojue_5                     Admiral Graf SpeeIdol
@@ -1571,9 +1571,9 @@
   407041   16  145      fulici_2                         Fritz RumeyBunny
   408010    0    0      u81                              U-81
   408011    7  107      u81_2                            U-81Party
-  408012    3  152      u81_3                            U-81Spring
+  408012    3  152      u81_3                            U-81Festival
   408020    0    0      u47                              U-47
-  408021    9  105      u47_2                            U-47Casual
+  408021    9  105      u47_2                            U-47Bike
   408022    7  115      u47_3                            U-47Party
   408023   17    0      u47_4                            U-47Maid
   408024   18  156      u47_5                            U-47Vampire
@@ -1590,12 +1590,12 @@
   408070    0    0      u522                             U-522
   408080    0    0      u110                             U-110
   408081    4  103      u110_2                           U-110School
-  408082    7  135      u110_3                           U-110Party
+  408082    7  135      u110_3                           U-110Casual
   408083   11  120      u110_4                           U-110Idol
   408084    2  126      u110_5                           U-110New Year
   408085    3  152      u110_6                           U-110Spring
   408090    0    0      u96                              U-96
-  408091   20  109      u96_2                            U-96Home Relaxation
+  408091   20  109      u96_2                            U-96Casual
   408092   13  112      u96_3                            U-96Sport
   408093   14  186      u96_4                            U-96RaceQueen
   408100    0    0      u37                              U-37
@@ -1610,7 +1610,7 @@
   408131    4  185      u31_2                            U-31School
   408140    0    0      u552                             U-552
   408141   12  170      u552_2                           U-552Special Exercise
-  431230   20  109      z23_9                            Z23Home Relaxation
+  431230   20  109      z23_9                            Z23Bluray2
   431232   24  158      z23_10                           Z23RPG
   431233    7  136      z23_12                           Z23Party2
   431234    3  144      z23_13                           Z23Spring
@@ -1800,7 +1800,7 @@
   605020    0    0      lituoliao                        Littorio
   605021    6  106      lituoliao_2                      LittorioSummer
   605022    7  136      lituoliao_3                      LittorioParty
-  605023   20  109      lituoliao_4                      LittorioHome Relaxation
+  605023   20  109      lituoliao_4                      LittorioCasual
   605024   23  169      lituoliao_5                      LittorioWork
   605030    0    0      luoma                            Roma
   605031   21  159      luoma_2                          RomaDance
@@ -1808,7 +1808,7 @@
   605050    0    0      jiafuerbojue                     Conte di Cavour
   605051    6  106      jiafuerbojue_2                   Conte di CavourSummer
   605060    0    0      kaisa                            Giulio Cesare
-  605061   20    0      kaisa_2                          Giulio CesareHome Relaxation
+  605061   20    0      kaisa_2                          Giulio CesareCasual
   605062    6  133      kaisa_3                          Giulio CesareSummer
   605070    0    0      andelieyaduoliya                 Andrea Doria
   605071   23  170      andelieyaduoliya_2               Andrea DoriaWork
@@ -1835,25 +1835,25 @@
   699030    0    0      kunibeierdi                      Vittorio Cuniberti
   699031   17  185      kunibeierdi_2                    Vittorio CunibertiMaid
   701020    0    0      weiyan                           Grozny
-  701021   12  130      weiyan_2                         GroznySpecial Exercise
-  701022   20  109      weiyan_3                         GroznyHome Relaxation
-  701023   12  154      weiyan_4                         GroznySpecial Exercise2
+  701021   12  130      weiyan_2                         GroznyPrison
+  701022   20  109      weiyan_3                         GroznyCasual
+  701023   12  154      weiyan_4                         GroznySpecial Exercise
   701024    3  157      weiyan_5                         GroznySpring
   701025   22  167      weiyan_6                         GroznyHot Springs
   701030    0    0      mingsike                         Minsk
-  701031   12  130      mingsike_2                       MinskSpecial Exercise
+  701031   12  130      mingsike_2                       MinskPrison
   701040    0    0      tashigan                         Tashkent
-  701041   12  130      tashigan_2                       TashkentSpecial Exercise
-  701042   20  109      tashigan_3                       TashkentHome Relaxation
+  701041   12  130      tashigan_2                       TashkentPrison
+  701042   20  109      tashigan_3                       TashkentCasual
   701043    7  146      tashigan_4                       TashkentParty
   701050    0  140      tashigan_idol                    Tashkent μ
   701060    0    0      shensu                           Stremitelny
-  701061   20  109      shensu_2                         StremitelnyHome Relaxation
+  701061   20  109      shensu_2                         StremitelnyCasual
   701062   15  309      shensu_4                         StremitelnyTravel
   701070    0    0      leiming                          Gremyashchy
-  701071   20  109      leiming_2                        GremyashchyHome Relaxation
+  701071   20  109      leiming_2                        GremyashchyCasual
   701080    0    0      hongliang                        Gromky
-  701081   20  109      hongliang_2                      GromkyHome Relaxation
+  701081   20  109      hongliang_2                      GromkyCasual
   701090    0    0      lingmin                          Soobrazitelny
   701091   12  154      lingmin_2                        SoobrazitelnySpecial Exercise
   701100    0    0      jifu                             Kiev
@@ -1877,19 +1877,19 @@
   702025    0  185      shuixingjinian_6                 Pamiat' MerkuriaEvent
   702029 9997    0      shuixingjinian_g                 Pamiat' MerkuriaKai
   702030    0    0      qiabayefu                        Chapayev
-  702031   12  130      qiabayefu_2                      ChapayevSpecial Exercise
-  702032   20  109      qiabayefu_3                      ChapayevHome Relaxation
+  702031   12  130      qiabayefu_2                      ChapayevPrison
+  702032   20  109      qiabayefu_3                      ChapayevCasual
   702033   10  114      qiabayefu_4                      ChapayevFestival
   702034    7  159      qiabayefu_5                      ChapayevParty
   702040    0    0      jiluofu                          Kirov
-  702041   20  109      jiluofu_2                        KirovHome Relaxation
+  702041   20  109      jiluofu_2                        KirovCasual
   702042   12  154      jiluofu_3                        KirovSpecial Exercise
   702043   13  112      jiluofu_4                        KirovSport
   702050    0    0      gubixuefu                        Kuybyshev
   702051    3  152      gubixuefu_2                      KuybyshevSpring
   702052   16  145      gubixuefu_3                      KuybyshevBunny
   702060    0    0      moermansike                      Murmansk
-  702061   20  109      moermansike_2                    MurmanskHome Relaxation
+  702061   20  109      moermansike_2                    MurmanskCasual
   702062    3  157      moermansike_3                    MurmanskSpring
   702070    0    0      fuluoxiluofu                     Voroshilov
   702071   22  142      fuluoxiluofu_2                   VoroshilovHot Springs
@@ -1901,7 +1901,7 @@
   702100    0    0      bojiateli                        Bogatyr
   702101    3  144      bojiateli_2                      BogatyrSpring
   703010    0    0      talin                            Tallinn
-  703011   20  136      talin_3                          TallinnHome Relaxation
+  703011   20  136      talin_3                          TallinnCasual
   703012   12  154      talin_2                          TallinnSpecial Exercise
   703013    3  102      talin_4                          TallinnSpring
   703020    0    0      kuersike                         Kursk
@@ -1917,10 +1917,10 @@
   705022   28  172      suweiaitongmeng_3                Sovetsky SoyuzNinjaForm2
   705023   28  142      suweiaitongmeng_4                Sovetsky SoyuzNinja
   705040    0    0      suweiaibeilaluosi                Sovetskaya Belorussiya
-  705041   20  136      suweiaibeilaluosi_2              Sovetskaya BelorussiyaHome Relaxation
+  705041   20  136      suweiaibeilaluosi_2              Sovetskaya BelorussiyaCasual
   705042    6  106      suweiaibeilaluosi_3              Sovetskaya BelorussiyaSummer
   705050    0    0      suweiailuoxiya                   Sovetskaya Rossiya
-  705051   12  130      suweiailuoxiya_2                 Sovetskaya RossiyaSpecial Exercise
+  705051   12  130      suweiailuoxiya_2                 Sovetskaya RossiyaPrison
   705060    0    0      aerhangeersike                   Arkhangelsk
   705061   12  154      aerhangeersike_2                 ArkhangelskSpecial Exercise
   705062   24  177      aerhangeersike_3                 ArkhangelskRPG
@@ -1945,24 +1945,24 @@
   799031   16  185      dimiteli_2                       Dmitri DonskoiBunny
   801010    0    0      kaixuan                          Le Triomphant
   801020    0    0      fuerban                          Forbin
-  801021    9    0      fuerban_2                        ForbinCasual
+  801021    9    0      fuerban_2                        ForbinMisc
   801022    4  103      fuerban_3                        ForbinSchool
   801023    7  135      fuerban_4                        ForbinParty
   801028 9998    0      fuerban_h                        ForbinWedding
   801029 9997    0      fuerban_g                        ForbinKai
   801030    0    0      lumang                           Le Téméraire
   801031    6  106      lumang_2                         Le TéméraireSummer
-  801032   20  109      lumang_3                         Le TéméraireHome Relaxation
+  801032   20  109      lumang_3                         Le TéméraireLe Casual
   801033   13  112      lumang_4                         Le TéméraireSport
   801040    0    0      juejiang                         L'Opiniâtre
   801041    6  106      juejiang_2                       L'OpiniâtreSummer
   801050    0    0      dadan                            Le Hardi
   801051   22  191      dadan_2                          Le HardiHot Springs
   801070    0    0      kebu                             Le Terrible
-  801071   20  109      kebu_3                           Le TerribleHome Relaxation
+  801071   20  109      kebu_3                           Le TerribleLe Casual
   801072    6  133      kebu_2                           Le TerribleSummer
   801080    0    0      mayebuleize                      Maillé Brézé
-  801081   20  109      mayebuleize_3                    Maillé BrézéHome Relaxation
+  801081   20  109      mayebuleize_3                    Maillé BrézéCasual
   801082    7  146      mayebuleize_2                    Maillé BrézéParty
   801090    0    0      lumang_idol                      Le Téméraire μ
   802010    0    0      aimierbeierding                  Émile Bertin
@@ -2030,7 +2030,7 @@
   900010    0    0 NPC  bisimai                          Bismarck
   900011    0    0 NPC  unknown1                         Tester
   900012    0    0 NPC  unknown2                         Observer
-  900013    0    0 NPC  ligen                            Tone
+  900013    0    0 NPC  ligen                            ChikumaOriginal
   900014    0    0 NPC  wudao                            Kirishima
   900015    0    0 NPC  zuishang                         Mogami
   900016    0    0 NPC  aidang                           Atago
@@ -2063,7 +2063,7 @@
   900076    0    0 NPC  hdn301_memory                    BlancMemory
   900077    0    0 NPC  hdn401_memory                    VertMemory
   900079    0    0 NPC  guangrong                        Glorious
-  900130    0    0 NPC  changmen_2                       Great Fox's Respite
+  900130    0    0 NPC  changmen_2                       Great Fox's RespiteSleepy
   900132    0    0 NPC  hailunna                         Helena
   900133    0    0 NPC  beikaluolaina                    North Carolina
   900134    0    0 NPC  huashengdun                      Washington
@@ -2388,7 +2388,7 @@
   901071    6  164      mojiaduoer_2                     MogadorSummer
   901072   15  308      mojiaduoer_3                     MogadorHospital
   901110    0    0      edu                              Le Malin
-  901111   20    0      edu_2                            Le MalinHome Relaxation
+  901111   20    0      edu_2                            Le MalinLe Casual
   901112    6  106      edu_3                            Le MalinSummer
   901113   16  145      edu_4                            Le MalinBunny
   901120    0  141      edu_idol                         Le Malin μ
@@ -2548,7 +2548,7 @@
 10100080    0    0      hdn402_1                         Green Heart
 10100081 9999  204      hdn402_2                         Green HeartCollab
 10400010    0    0      aijiangdd                        Kizuna AI
-10400011   10  114      aijiangdd_2                      Kizuna AIFestival
+10400011   10  114      aijiangdd_2                      Kizuna AIKizuna
 10400020    0    0      aijiangcl                        Elegant Kizuna AI
 10400030    0    0      aijiangcv                        Anniversary Kizuna AI
 10400040    0    0      aijiangbb                        Super Gamer Kizuna AI
@@ -2557,13 +2557,13 @@
 10500020    0    0      vtuber_sora                      Tokino Sora
 10500021    6  106      vtuber_sora_2                    Tokino SoraSummer
 10500030    0    0      vtuber_aqua                      Minato Aqua
-10500031   20  124      vtuber_aqua_2                    Minato AquaHome Relaxation
+10500031   20  124      vtuber_aqua_2                    Minato AquaMaid
 10500040    0    0      vtuber_matsuri                   Natsuiro Matsuri
-10500041   20  122      vtuber_matsuri_2                 Natsuiro MatsuriHome Relaxation
+10500041   20  122      vtuber_matsuri_2                 Natsuiro MatsuriSummer
 10500050    0    0      vtuber_ayame                     Nakiri Ayame
 10500051    6  106      vtuber_ayame_2                   Nakiri AyameSummer
 10500060    0    0      vtuber_shion                     Murasaki Shion
-10500061   20  123      vtuber_shion_2                   Murasaki ShionHome Relaxation
+10500061   20  123      vtuber_shion_2                   Murasaki ShionMagician
 10500070    0    0      vtuber_mio                       Ookami Mio
 10500071    6  106      vtuber_mio_2                     Ookami MioSummer
 10600010    0    0      maliluosi_doa                    Marie Rose
@@ -2616,8 +2616,8 @@
 10800011    9  112      baoduoliuhua_2                   Rikka TakaradaCasual
 10800012   20  109      baoduoliuhua_3                   Rikka TakaradaHome Relaxation
 10800020    0    0      qian                             Akane Shinjo
-10800021   20  109      qian_2                           Akane ShinjoHome Relaxation
-10800022   20  109      qian_3                           Akane ShinjoHome Relaxation2
+10800021   20  109      qian_2                           Akane ShinjoCasual
+10800022   20  109      qian_3                           Akane ShinjoHome Relaxation
 10800030    0    0      lian                             Hass
 10800031    9  148      lian_2                           HassCasual
 10800040    0    0      naimeizi                         Namiko

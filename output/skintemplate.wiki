@@ -36,7 +36,7 @@
 {{ShipDisplay|4|Laffey|BB|New Year|Snow Rabbit and Candy Apple|{{Gem}} 680|||101}}
 {{ShipDisplay|4|Laffey|BB|Spring|White Rabbit Welcomes the Spring|{{Gem}} 1080|||102}}
 {{ShipDisplay|4|Laffey|BB|CoCo|Bunny Clerk?|{{Gem}} 700}}
-{{ShipDisplay|4|Laffey|BB|Casual|Picnic Adventure?||1||113}}
+{{ShipDisplay|4|Laffey|BB|Bluray|Picnic Adventure?||1||113}}
 {{ShipDisplay|4|Laffey|BB|Idol|Bunny Idol @Unmotivated|{{Gem}} 800|||120}}
 {{ShipDisplay|4|Laffey|BB|Bluray2|Sleep to Clean Another Day||1||109}}
 {{ShipDisplay|4|Laffey|BB|Wedding|White Rabbit's Oath||1}}
@@ -68,7 +68,7 @@
 {{ShipDisplay|3|Jenkins|DD||'''Construction'''}}
 {{ShipDisplay|3|Jenkins|DD|Christmas|Light of the Holiest Star|{{Gem}} 800|||125}}
 {{ShipDisplay|4|Nicholas|DD||'''Construction'''}}
-{{ShipDisplay|4|Nicholas|DD|Hospital|Nurse Nicholas|{{Gem}} 700}}
+{{ShipDisplay|4|Nicholas|DD|Nurse|Nurse Nicholas|{{Gem}} 700}}
 {{ShipDisplay|4|Nicholas|DD|Christmas|Surprise!?|{{Gem}} 780|||100}}
 {{ShipDisplay|4|Nicholas|DD|Summer|Summer Cleaning "Volunteer"|{{Gem}} 780|||133}}
 {{ShipDisplay|4|Nicholas|DD|School|After-School Promise|{{Gem}} 780|||103}}
@@ -144,7 +144,7 @@
 {{ShipDisplay|4|Cleveland|CL||'''Construction'''}}
 {{ShipDisplay|4|Cleveland|CL|Halloween|Reaper Fever|{{Gem}} 800}}
 {{ShipDisplay|4|Cleveland|CL|Party|Gentry Knight|{{Gem}} 1080|||107}}
-{{ShipDisplay|4|Cleveland|CL|Casual|Road Trip!|{{Gem}} 780|||118}}
+{{ShipDisplay|4|Cleveland|CL|Roadtrip|Road Trip!|{{Gem}} 780|||118}}
 {{ShipDisplay|4|Cleveland|CL|New Year|New Year's Challenge!|{{Gem}} 780|||126}}
 {{ShipDisplay|4|Cleveland|CL|Travel|Southbound Journey||1||149}}
 {{ShipDisplay|4|Cleveland|CL|Party2|Golden Conductor||1||146}}
@@ -183,7 +183,7 @@
 {{ShipDisplay|3|San Juan|CL||'''Construction'''}}
 {{ShipDisplay|3|San Juan|CL|Party|The Longing Princess|{{Gem}} 780|||146}}
 {{ShipDisplay|4|Birmingham|CL||'''Construction'''}}
-{{ShipDisplay|4|Birmingham|CL|School|Rider of Red|{{Gem}} 780|||103}}
+{{ShipDisplay|4|Birmingham|CL|Casual|Rider of Red|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Birmingham|CL|Spring|Fruitful Snow of an Auspicious Year|{{Gem}} 800|||144}}
 {{ShipDisplay|4|Birmingham|CL|Summer|To Where the Wind Blows||1||133}}
 {{ShipDisplay|4|Birmingham|CL|Maid|Briar Maid|{{Gem}} 780|1||321}}
@@ -201,7 +201,7 @@
 {{ShipDisplay|3|Marblehead|CL||'''Construction'''}}
 {{ShipDisplay|3|Marblehead|CL|Sport|Boxing Girl!|{{Gem}} 700}}
 {{ShipDisplay|3|Marblehead|CL|Christmas|Charmer in the Snowy Reflection||1||1102}}
-{{ShipDisplay|3|Marblehead|CL|Spring|Moongazing on the 29½th|{{Gem}} 800|||144}}
+{{ShipDisplay|3|Marblehead|CL|Festival|Moongazing on the 29½th|{{Gem}} 800|||144}}
 {{ShipDisplay|3|Marblehead|CL|School|Not-So-Serendipitous Rain|{{Gem}} 880||DYN|147}}
 {{ShipDisplay|4|Boise|CL||'''Construction'''}}
 {{ShipDisplay|4|Boise|CL|Bunny|Sheepish Sapphire|{{Gem}} 1080|||145}}
@@ -234,7 +234,7 @@
 {{ShipDisplay|4|Quincy|CA||'''Construction'''}}
 {{ShipDisplay|4|Quincy|CA|Summer|Sizzling Summer, Brisk Breeze|{{Gem}} 780|||106}}
 {{ShipDisplay|4|Vincennes|CA||'''Construction'''}}
-{{ShipDisplay|4|Vincennes|CA|Home Relaxation|Sweet Dreams|{{Gem}} 700}}
+{{ShipDisplay|4|Vincennes|CA|Sleepy|Sweet Dreams|{{Gem}} 700}}
 {{ShipDisplay|4|Vincennes|CA|School|Leisurely ABC's|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Wichita|CA||'''Construction'''}}
 {{ShipDisplay|4|Wichita|CA|Party|The General's Banquet|{{Gem}} 800|||135}}
@@ -350,7 +350,7 @@
 {{ShipDisplay|5|Enterprise|CV||'''Construction'''}}
 {{ShipDisplay|5|Enterprise|CV|Christmas|Reindeer Master|{{Gem}} 880|||100}}
 {{ShipDisplay|5|Enterprise|CV|Spring|Blooming Peony|{{Gem}} 880|||102}}
-{{ShipDisplay|5|Enterprise|CV|Casual|Anniversary Ride|{{Gem}} 880|||118}}
+{{ShipDisplay|5|Enterprise|CV|Roadtrip|Anniversary Ride|{{Gem}} 880|||118}}
 {{ShipDisplay|5|Enterprise|CV|Bluray|Soaring Wings of Freedom||1}}
 {{ShipDisplay|5|Enterprise|CV|Party|Heroic Finery|{{Gem}} 900|||135}}
 {{ShipDisplay|5|Enterprise|CV|RaceQueen|Wind Catcher|{{Gem}} 1200|||132}}
@@ -386,12 +386,12 @@
 {{ShipDisplay|6|Lexington II|CV||'''Construction'''}}
 {{ShipDisplay|6|Lexington II|CV|Maid|The Fluffiest of Maids|{{Gem}} 1180|1|L2D|109}}
 {{ShipDisplay|5|Bunker Hill|CV||'''Construction'''}}
-{{ShipDisplay|5|Bunker Hill|CV|Home Relaxation|Mission Relaxation|{{Gem}} 880|1||109}}
+{{ShipDisplay|5|Bunker Hill|CV|Casual|Mission Relaxation|{{Gem}} 880|1||109}}
 {{ShipDisplay|4|Independence|CVL||'''Construction'''}}
 {{ShipDisplay|4|Independence|CVL|School|Transfer Student From Afar|{{Gem}} 780|1||103}}
 {{ShipDisplay|4|Independence|CVL|Party|The Independent Line|{{Gem}} 800|||135}}
-{{ShipDisplay|4|Independence|CVL|Home Relaxation|Liberty and Leisure|{{Gem}} 780|||109}}
-{{ShipDisplay|4|Independence|CVL|Casual|The Tailwind of Opportunity|{{Gem}} 780|||108}}
+{{ShipDisplay|4|Independence|CVL|Casual|Liberty and Leisure|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Independence|CVL|Casual2|The Tailwind of Opportunity|{{Gem}} 780|||108}}
 {{ShipDisplay|4|Independence|CVL|Kai|Independence (Retrofit)||1}}
 {{ShipDisplay|4|Princeton|CVL||'''Construction'''}}
 {{ShipDisplay|4|Princeton|CVL|Summer|Seaside Training|{{Gem}} 780|1||106}}
@@ -402,12 +402,12 @@
 {{ShipDisplay|4|Langley II|CVL||'''Construction'''}}
 {{ShipDisplay|4|Langley II|CVL|Summer|On-the-Clock Vacation|{{Gem}} 780|||164}}
 {{ShipDisplay|4|Bataan|CVL||'''Construction'''}}
-{{ShipDisplay|4|Bataan|CVL|Home Relaxation|Comfy Cotton Jammies|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Bataan|CVL|Sleepy|Comfy Cotton Jammies|{{Gem}} 780|||109}}
 {{ShipDisplay|4|San Jacinto|CVL||'''Construction'''}}
 {{ShipDisplay|4|San Jacinto|CVL|Bunny|Flavor of the Day|{{Gem}} 780|1||145}}
 {{ShipDisplay|5|Shangri-La|CV||'''Construction'''}}
 {{ShipDisplay|5|Shangri-La|CV|Casual|Utopia's Collector|{{Gem}} 880|1||110}}
-{{ShipDisplay|5|Shangri-La|CV|Casual2|Explorer of the Lost World|{{Gem}} 800|1}}
+{{ShipDisplay|5|Shangri-La|CV|Misc|Explorer of the Lost World|{{Gem}} 800|1}}
 {{ShipDisplay|4|Little Enterprise|CV||'''Construction'''}}
 {{ShipDisplay|4|Dace|SS||'''Construction'''}}
 {{ShipDisplay|5|Albacore|SS||'''Construction'''}}
@@ -465,7 +465,7 @@
 {{ShipDisplay|3|Amazon|DD|Party|Little Orchestra|{{Gem}} 780|||107}}
 {{ShipDisplay|3|Amazon|DD|Kai|Amazon (Retrofit)||1}}
 {{ShipDisplay|3|Acasta|DD||'''Construction'''}}
-{{ShipDisplay|3|Acasta|DD|Casual|Fashionable Outing|{{Gem}} 700}}
+{{ShipDisplay|3|Acasta|DD|School|Fashionable Outing|{{Gem}} 700}}
 {{ShipDisplay|3|Acasta|DD|Misc|Lights of the Lantern Festival|{{Gem}} 780|||102}}
 {{ShipDisplay|3|Acasta|DD|Bunny|Monochromatic Marvel|{{Gem}} 780|||145}}
 {{ShipDisplay|3|Acasta|DD|Kai|Acasta (Retrofit)||1}}
@@ -501,7 +501,7 @@
 {{ShipDisplay|4|Javelin|DD|Summer|Beach Picnic!|{{Gem}} 1080|||106}}
 {{ShipDisplay|4|Javelin|DD|CoCo|Let's Become Waitresses!|{{Gem}} 700}}
 {{ShipDisplay|4|Javelin|DD|School|Slow Ahead!||1||103}}
-{{ShipDisplay|4|Javelin|DD|Home Relaxation|Operation: Pillow Fight!||1||109}}
+{{ShipDisplay|4|Javelin|DD|Bluray|Operation: Pillow Fight!||1||109}}
 {{ShipDisplay|4|Javelin|DD|Idol|Energetic Idol @120% Motivation!||1||120}}
 {{ShipDisplay|4|Javelin|DD|RPG|A Legend is Born?!|{{Gem}} 780|1||158}}
 {{ShipDisplay|4|Javelin|DD|Wedding|Blissful Purity||1}}
@@ -510,13 +510,13 @@
 {{ShipDisplay|3|Juno|DD|Festival|Fairly Flavourful Festival||1||114}}
 {{ShipDisplay|4|Vampire|DD||'''Construction'''}}
 {{ShipDisplay|4|Vampire|DD|Spring|The Breath of Spring|{{Gem}} 880|||102}}
-{{ShipDisplay|4|Vampire|DD|Hospital|Little Devil in White||1}}
+{{ShipDisplay|4|Vampire|DD|Nurse|Little Devil in White||1}}
 {{ShipDisplay|4|Vampire|DD|Festival|Night Princess's Regalia|{{Gem}} 1080|1||114}}
 {{ShipDisplay|4|Vampire|DD|Idol|Night Princess Idol|{{Gem}} 800|||120}}
 {{ShipDisplay|4|Vampire|DD|Christmas|Night Princess's Festive Feast||1||125}}
 {{ShipDisplay|4|Vampire|DD|Wedding|Eloi's Blessing||1}}
 {{ShipDisplay|3|Jupiter|DD||'''Construction'''}}
-{{ShipDisplay|3|Jupiter|DD|Home Relaxation|Fanclub Sleepover||1||109}}
+{{ShipDisplay|3|Jupiter|DD|Casual|Fanclub Sleepover||1||109}}
 {{ShipDisplay|3|Jersey|DD||'''Construction'''}}
 {{ShipDisplay|4|Matchless|DD||'''Construction'''}}
 {{ShipDisplay|4|Matchless|DD|Casual|Escort Me Please!|{{Gem}} 780|||113}}
@@ -588,13 +588,13 @@
 {{ShipDisplay|4|Aurora|CL||'''Construction'''}}
 {{ShipDisplay|4|Aurora|CL|Spring|The Tale of Spring|{{Gem}} 880|||102}}
 {{ShipDisplay|4|Aurora|CL|Party|Dawn's Paean|{{Gem}} 780|||107}}
-{{ShipDisplay|4|Aurora|CL|Spring2|Heritage of Yu City|{{Gem}} 1100|1||128}}
+{{ShipDisplay|4|Aurora|CL|Collab|Heritage of Yu City|{{Gem}} 1100|1||128}}
 {{ShipDisplay|4|Aurora|CL|Wedding|Garb of Eternal Prosperity||1}}
 {{ShipDisplay|3|Fiji|CL||'''Construction'''}}
 {{ShipDisplay|3|Fiji|CL|Casual|Trendy and Vogue?|{{Gem}} 700}}
 {{ShipDisplay|3|Jamaica|CL||'''Construction'''}}
-{{ShipDisplay|3|Jamaica|CL|Casual|Dark Bolt|{{Gem}} 780|||105}}
-{{ShipDisplay|3|Jamaica|CL|Casual2|Highway Star||1||118}}
+{{ShipDisplay|3|Jamaica|CL|Bike|Dark Bolt|{{Gem}} 780|||105}}
+{{ShipDisplay|3|Jamaica|CL|Roadtrip|Highway Star||1||118}}
 {{ShipDisplay|4|Little Bel|CL||'''Construction'''}}
 {{ShipDisplay|3|Newcastle|CL||'''Construction'''}}
 {{ShipDisplay|3|Newcastle|CL|Flower|Hibiscus Garments|{{Gem}} 700}}
@@ -693,7 +693,7 @@
 {{ShipDisplay|4|Queen Elizabeth|BB|School|Queen of the Campus||1||103}}
 {{ShipDisplay|4|Queen Elizabeth|BB|Spring|Crown Jewel of the Royal Navy|{{Gem}} 800|||144}}
 {{ShipDisplay|4|Queen Elizabeth|BB|Maid|Yes, Your Maidness!|{{Gem}} 1080||L2D|150}}
-{{ShipDisplay|4|Queen Elizabeth|BB|Summer|Seaside Orders||1||117}}
+{{ShipDisplay|4|Queen Elizabeth|BB|Bluray|Seaside Orders||1||117}}
 {{ShipDisplay|5|Warspite|BB||'''Construction'''}}
 {{ShipDisplay|5|Warspite|BB|Christmas|Christmas Warrior|{{Gem}} 880|||100}}
 {{ShipDisplay|5|Warspite|BB|Idol|Under Pleasure|{{Gem}} 900|||120}}
@@ -745,7 +745,7 @@
 {{ShipDisplay|4|Unicorn|CVL|Casual|Long-Awaited Date|{{Gem}} 1080|||108}}
 {{ShipDisplay|4|Unicorn|CVL|New Year|Prayer of Plum and Snow|{{Gem}} 780|||126}}
 {{ShipDisplay|4|Unicorn|CVL|Idol|Angelic Night|{{Gem}} 1100|||120}}
-{{ShipDisplay|4|Unicorn|CVL|Home Relaxation|Icy-Sweet Storytime|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Unicorn|CVL|Casual2|Icy-Sweet Storytime|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Unicorn|CVL|Hospital|Angelic Nurse||1||138}}
 {{ShipDisplay|4|Unicorn|CVL|Wedding|A Dream of Pure Vows||1}}
 {{ShipDisplay|4|Unicorn|CVL|Kai|Unicorn (Retrofit)||1}}
@@ -874,7 +874,7 @@
 {{ShipDisplay|3|Inazuma|DD|Tea Party|Vanilla Pudding|{{Gem}} 650}}
 {{ShipDisplay|3|Inazuma|DD|Festival|Flash of Fireworks|{{Gem}} 780|1||114}}
 {{ShipDisplay|3|Inazuma|DD|Party|Dusk's Lightning|{{Gem}} 800|||135}}
-{{ShipDisplay|3|Inazuma|DD|Travel|Maid's Flower Offering||1||172}}
+{{ShipDisplay|3|Inazuma|DD|Maid|Maid's Flower Offering||1||172}}
 {{ShipDisplay|3|Shiratsuyu|DD||'''Construction'''}}
 {{ShipDisplay|3|Shiratsuyu|DD|Maid|Is The Order A Torpedo?|{{Gem}} 780|1||104}}
 {{ShipDisplay|3|Shiratsuyu|DD|Spring|Thawing Snow, Fireworks Alight|{{Gem}} 800|1||152}}
@@ -898,13 +898,13 @@
 {{ShipDisplay|3|Kagerou|DD|Halloween|Pumpkins and Festivities!|{{Gem}} 600}}
 {{ShipDisplay|3|Kagerou|DD|Kai|Kagerou (Retrofit)||1}}
 {{ShipDisplay|2|Shiranui|DD||'''Construction'''}}
-{{ShipDisplay|2|Shiranui|DD|Party|Mooncake Merchant||1||115}}
+{{ShipDisplay|2|Shiranui|DD|Event|Mooncake Merchant||1||115}}
 {{ShipDisplay|2|Shiranui|DD|Kai|Shiranui (Retrofit)||1}}
 {{ShipDisplay|4|Nowaki|DD||'''Construction'''}}
 {{ShipDisplay|3|Hatsuharu|DD||'''Construction'''}}
 {{ShipDisplay|3|Hatsuharu|DD|Snow|Snow Day Hatsuharu|{{Gem}} 700}}
 {{ShipDisplay|3|Hatsuharu|DD|Party|Hatsuharu in the Limelight||1||146}}
-{{ShipDisplay|3|Hatsuharu|DD|Travel|Hatsuharu's Cat Café Caper||1||160}}
+{{ShipDisplay|3|Hatsuharu|DD|Maid|Hatsuharu's Cat Café Caper||1||160}}
 {{ShipDisplay|3|Hatsuharu|DD|Kai|Hatsuharu (Retrofit)||1}}
 {{ShipDisplay|3|Wakaba|DD||'''Construction'''}}
 {{ShipDisplay|3|Wakaba|DD|Christmas|Holiday Special Wakaba!||1||125}}
@@ -944,10 +944,10 @@
 {{ShipDisplay|2|Kisaragi|DD|New Year|New Year's Wish||1||101}}
 {{ShipDisplay|2|Kisaragi|DD|Kai|Kisaragi (Retrofit)||1}}
 {{ShipDisplay|2|Uzuki|DD||'''Construction'''}}
-{{ShipDisplay|2|Uzuki|DD|Home Relaxation|Sleepy Uzuki|{{Gem}} 700}}
+{{ShipDisplay|2|Uzuki|DD|Sleepy|Sleepy Uzuki|{{Gem}} 700}}
 {{ShipDisplay|2|Minazuki|DD||'''Construction'''}}
 {{ShipDisplay|3|Fumizuki|DD||'''Construction'''}}
-{{ShipDisplay|3|Fumizuki|DD|Home Relaxation|Sleepy Fairy|{{Gem}} 700}}
+{{ShipDisplay|3|Fumizuki|DD|Sleepy|Sleepy Fairy|{{Gem}} 700}}
 {{ShipDisplay|3|Nagatsuki|DD||'''Construction'''}}
 {{ShipDisplay|3|Nagatsuki|DD|Maid|Dangerous Kitty Maid?|{{Gem}} 780|||104}}
 {{ShipDisplay|2|Mikazuki|DD||'''Construction'''}}
@@ -968,14 +968,14 @@
 {{ShipDisplay|4|Harutsuki|DD|New Year|A Dance for the Coming Spring||1||126}}
 {{ShipDisplay|4|Harutsuki|DD|RPG|Little Steamy Sprite|{{Gem}} 780|||172}}
 {{ShipDisplay|4|Yoizuki|DD||'''Construction'''}}
-{{ShipDisplay|4|Yoizuki|DD|Sport|Sports Festival Preparations|{{Gem}} 780|||112}}
+{{ShipDisplay|4|Yoizuki|DD|School|Sports Festival Preparations|{{Gem}} 780|||112}}
 {{ShipDisplay|4|Yoizuki|DD|Spring|Firecrackers and Steamed Buns|{{Gem}} 800|||144}}
 {{ShipDisplay|3|Urakaze|DD||'''Construction'''}}
 {{ShipDisplay|3|Urakaze|DD|Christmas|Seasonal Shogun|{{Gem}} 780|||100}}
 {{ShipDisplay|3|Urakaze|DD|School|Sengoku☆Shredder!|{{Gem}} 780|||103}}
 {{ShipDisplay|3|Isokaze|DD||'''Construction'''}}
 {{ShipDisplay|3|Isokaze|DD|New Year|New Year's Campaign|{{Gem}} 780|||101}}
-{{ShipDisplay|3|Isokaze|DD|School|Sengoku☆Smasher!||1||103}}
+{{ShipDisplay|3|Isokaze|DD|Idol|Sengoku☆Smasher!||1||103}}
 {{ShipDisplay|3|Hamakaze|DD||'''Construction'''}}
 {{ShipDisplay|3|Hamakaze|DD|School|The Honors Student|{{Gem}} 780|1||103}}
 {{ShipDisplay|3|Hamakaze|DD|Maid|The Secret Ingredient is Love?!|{{Gem}} 780|||160}}
@@ -1080,10 +1080,10 @@
 {{ShipDisplay|5|Noshiro|CL|New Year|Uncharted Festival Grounds?|{{Gem}} 1180|||126}}
 {{ShipDisplay|5|Noshiro|CL|Party|Xanadu's Eventide|{{Gem}} 900|||135}}
 {{ShipDisplay|5|Noshiro|CL|Spring|Fragrance of the Eastern Snow|{{Gem}} 900|||144}}
-{{ShipDisplay|5|Noshiro|CL|Home Relaxation|Cozy Enclave|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Noshiro|CL|Casual|Cozy Enclave|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Noshiro|CL|Maid|Hold the Ice|{{Gem}} 880|||150}}
 {{ShipDisplay|5|Noshiro|CL|Summer|Unwinding in the Sunshine|{{Gem}} 1180||L2D|133}}
-{{ShipDisplay|5|Noshiro|CL|Casual|Dressed-Up Date|{{Gem}} 880|1||529}}
+{{ShipDisplay|5|Noshiro|CL|Casual2|Dressed-Up Date|{{Gem}} 880|1||529}}
 {{ShipDisplay|5|Noshiro|CL|Wedding|A Tale of Two Lovers||1}}
 {{ShipDisplay|5|Sakawa|CL||'''Construction'''}}
 {{ShipDisplay|5|Sakawa|CL|Maid|The Colors of Love|{{Gem}} 1180|||160}}
@@ -1141,7 +1141,7 @@
 {{ShipDisplay|4|Suzuya|CA|Hospital|Midnight Care|{{Gem}} 780|1||138}}
 {{ShipDisplay|4|Kumano|CA||'''Construction'''}}
 {{ShipDisplay|4|Kumano|CA|Summer|Fancy Waves|{{Gem}} 780|||106}}
-{{ShipDisplay|4|Kumano|CA|Home Relaxation|PJ Poker Party|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Kumano|CA|Casual|PJ Poker Party|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Kumano|CA|Dance|One Thousand and One Nights' Wishes|{{Gem}} 800|||159}}
 {{ShipDisplay|6|Unzen|BC||'''Construction'''}}
 {{ShipDisplay|6|Unzen|BC|Summer|Sojourn Through Clear Seas|{{Gem}} 1180||L2D|168}}
@@ -1149,12 +1149,12 @@
 {{ShipDisplay|5|Asama|CA||'''Construction'''}}
 {{ShipDisplay|5|Asama|CA|Ninja|Blooming Upon a Bewitching Night|{{Gem}} 1180|1|L2D|172}}
 {{ShipDisplay|4|Kongou|BC||'''Construction'''}}
-{{ShipDisplay|4|Kongou|BC|New Year|The Beauties of Nature|{{Gem}} 780|||101}}
+{{ShipDisplay|4|Kongou|BC|Festival|The Beauties of Nature|{{Gem}} 780|||101}}
 {{ShipDisplay|4|Kongou|BC|Hospital|Hospital Talent|{{Gem}} 780|||138}}
 {{ShipDisplay|4|Kongou|BC|School|Breezy Commute|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Kongou|BC|Summer|Troubled Seas|{{Gem}} 880|1|DYN|164}}
 {{ShipDisplay|4|Hiei|BC||'''Construction'''}}
-{{ShipDisplay|4|Hiei|BC|Home Relaxation|Moonlit Cruise|{{Gem}} 700|1}}
+{{ShipDisplay|4|Hiei|BC|Sleepy|Moonlit Cruise|{{Gem}} 700|1}}
 {{ShipDisplay|4|Hiei|BC|Spring|Fragrant Red Plum|{{Gem}} 800|||128}}
 {{ShipDisplay|4|Hiei|BC|Summer|Beauty of the White Sands|{{Gem}} 780|1||106}}
 {{ShipDisplay|4|Haruna|BC||'''Construction'''}}
@@ -1162,7 +1162,7 @@
 {{ShipDisplay|4|Haruna|BC|Party|Scarlet Innocence|{{Gem}} 800|||135}}
 {{ShipDisplay|4|Haruna|BC|New Year|The Elegant Lotus|{{Gem}} 800|||143}}
 {{ShipDisplay|4|Kirishima|BC||'''Construction'''}}
-{{ShipDisplay|4|Kirishima|BC|School|After-School Cannon Time|{{Gem}} 880|1||103}}
+{{ShipDisplay|4|Kirishima|BC|Event|After-School Cannon Time|{{Gem}} 880|1||103}}
 {{ShipDisplay|4|Kirishima|BC|Casual|Summery Audacity|{{Gem}} 780|1||105}}
 {{ShipDisplay|4|Kirishima|BC|New Year|Casual Dazzle|{{Gem}} 780|||126}}
 {{ShipDisplay|4|Kirishima|BC|Spring|Graceful Ink Incense|{{Gem}} 800|||144}}
@@ -1174,7 +1174,7 @@
 {{ShipDisplay|4|Kongou μ|BC||'''Construction'''}}
 {{ShipDisplay|3|Fusou|BBV||'''Construction'''}}
 {{ShipDisplay|3|Fusou|BBV|Spring|The Celebration of Spring|{{Gem}} 680|||102}}
-{{ShipDisplay|3|Fusou|BBV|Home Relaxation|Perfect Partner?|{{Gem}} 780|||109}}
+{{ShipDisplay|3|Fusou|BBV|Casual|Perfect Partner?|{{Gem}} 780|||109}}
 {{ShipDisplay|3|Fusou|BBV|Wedding|United in Heart and Soul||1}}
 {{ShipDisplay|3|Fusou|BBV|Kai|Fusou (Retrofit)||1}}
 {{ShipDisplay|3|Yamashiro|BBV||'''Construction'''}}
@@ -1182,7 +1182,7 @@
 {{ShipDisplay|3|Yamashiro|BBV|Christmas|Holiday Offensive|{{Gem}} 680|||100}}
 {{ShipDisplay|3|Yamashiro|BBV|Party|Dressy Black Cat||1||107}}
 {{ShipDisplay|3|Yamashiro|BBV|Atre|Sales Clerk Offensive?!||1}}
-{{ShipDisplay|3|Yamashiro|BBV|Casual|Vacation Offensive!||1}}
+{{ShipDisplay|3|Yamashiro|BBV|Beach|Vacation Offensive!||1}}
 {{ShipDisplay|3|Yamashiro|BBV|School|Street Corner Offensive!|{{Gem}} 780|1||103}}
 {{ShipDisplay|3|Yamashiro|BBV|Wedding|Bridal Attack!||1}}
 {{ShipDisplay|3|Yamashiro|BBV|Kai|Yamashiro (Retrofit)||1}}
@@ -1191,9 +1191,9 @@
 {{ShipDisplay|3|Hyuuga|BBV||'''Construction'''}}
 {{ShipDisplay|3|Hyuuga|BBV|Kai|Hyuuga (Retrofit)||1}}
 {{ShipDisplay|5|Nagato|BB||'''Construction'''}}
-{{ShipDisplay|5|Nagato|BB|Home Relaxation|Great Fox's Respite|{{Gem}} 880|||111}}
+{{ShipDisplay|5|Nagato|BB|Sleepy|Great Fox's Respite|{{Gem}} 880|||111}}
 {{ShipDisplay|5|Nagato|BB|New Year|Guardian Fox's Shining Furisode|{{Gem}} 880|||126}}
-{{ShipDisplay|5|Nagato|BB|Home Relaxation2|Guardian Fox's Vacation|{{Gem}} 880|||142}}
+{{ShipDisplay|5|Nagato|BB|Casual|Guardian Fox's Vacation|{{Gem}} 880|||142}}
 {{ShipDisplay|5|Nagato|BB|Party|Guardian Fox's Procession|{{Gem}} 880|||155}}
 {{ShipDisplay|5|Nagato|BB|Spring|Guardian Fox's Blessed Bonds|{{Gem}} 1000|1|DYN|152}}
 {{ShipDisplay|5|Nagato|BB|Wedding|Great Fox's White Gown||1}}
@@ -1211,7 +1211,7 @@
 {{ShipDisplay|5|Mikasa|BB||'''Construction'''}}
 {{ShipDisplay|5|Mikasa|BB|School|Style of the Sakura Capital|{{Gem}} 880|1||105}}
 {{ShipDisplay|5|Mikasa|BB|New Year|Blossom-Viewing Season|{{Gem}} 880|1||113}}
-{{ShipDisplay|5|Mikasa|BB|Home Relaxation|Reverence for Rest and Relaxation|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Mikasa|BB|Casual|Reverence for Rest and Relaxation|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Mikasa|BB|Maid|A Romantic Respite|{{Gem}} 880|||160}}
 {{ShipDisplay|5|Mikasa|BB|New Year2|Beauty in Indigo|{{Gem}} 880|1||129}}
 {{ShipDisplay|5|Mikasa|BB|Wedding|Untarnished Splendor||1}}
@@ -1236,7 +1236,7 @@
 {{ShipDisplay|3|Shouhou|DD|Halloween|Patrolling Witch|{{Gem}} 600}}
 {{ShipDisplay|3|Shouhou|DD|Kai|Shouhou (Retrofit)||1}}
 {{ShipDisplay|4|Ryuujou|CVL||'''Construction'''}}
-{{ShipDisplay|4|Ryuujou|CVL|Home Relaxation|Slacking Samurai|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Ryuujou|CVL|Sleepy|Slacking Samurai|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Ryuujou|CVL|School|Dragon Hunter: Ryuujou's Rise|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Ryuujou|CVL|Theme Park|The Dragon Slides In!|{{Gem}} 800|||181}}
 {{ShipDisplay|5|Ryuuhou|CVL||'''Construction'''}}
@@ -1310,7 +1310,7 @@
 {{ShipDisplay|5|Unryuu|CV|Special ExerciseForm2|Mirage in the Night||1|DUAL|154}}
 {{ShipDisplay|5|I-19|SS||'''Construction'''}}
 {{ShipDisplay|5|I-19|SS|School|Departure's Gentle Breeze|{{Gem}} 880|||103}}
-{{ShipDisplay|5|I-19|SS|Home Relaxation|Pillowy Paradise|{{Gem}} 880|1||109}}
+{{ShipDisplay|5|I-19|SS|Sleepy|Pillowy Paradise|{{Gem}} 880|1||109}}
 {{ShipDisplay|5|I-19|SS|Bunny|Blossoming Bunny|{{Gem}} 880|||145}}
 {{ShipDisplay|4|I-26|SS||'''Construction'''}}
 {{ShipDisplay|4|I-26|SS|School|Deep-Sea Rabbit|{{Gem}} 780|||103}}
@@ -1351,7 +1351,7 @@
 {{ShipDisplay|5|Ibuki|CA|New Year|Winter Sylph's Reverie|{{Gem}} 1180|||101}}
 {{ShipDisplay|5|Ibuki|CA|Party|Snow on the Wind|{{Gem}} 880|||115}}
 {{ShipDisplay|5|Ibuki|CA|Spring|Arrival of Spring|{{Gem}} 900|||127}}
-{{ShipDisplay|5|Ibuki|CA|Home Relaxation|Tranquil Sunya|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Ibuki|CA|Casual|Tranquil Sunya|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Ibuki|CA|Summer|Traces of Summery Love|{{Gem}} 980|1|DYN|164}}
 {{ShipDisplay|5|Izumo|DD||'''Construction'''}}
 {{ShipDisplay|5|Izumo|DD|New Year|Izumo's Thousand Cherry Trees|{{Gem}} 880|||101}}
@@ -1409,7 +1409,7 @@
 {{ShipDisplay|4|Z25|DD||'''Construction'''}}
 {{ShipDisplay|4|Z25|DD|Summer|Hot Summer's Cool Breeze|{{Gem}} 780|||106}}
 {{ShipDisplay|4|Z26|DD||'''Construction'''}}
-{{ShipDisplay|4|Z26|DD|Home Relaxation|Sharing is Caring|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Z26|DD|Casual|Sharing is Caring|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Z28|DD||'''Construction'''}}
 {{ShipDisplay|4|Z28|DD|New Year|New Year Smorgasbord!|{{Gem}} 780|||126}}
 {{ShipDisplay|4|Z28|DD|Party|Sylvan Celebration|{{Gem}} 780|||155}}
@@ -1450,7 +1450,7 @@
 {{ShipDisplay|5|Magdeburg|CL|Summer|Gone Fishing|{{Gem}} 880|||133}}
 {{ShipDisplay|5|Emden|CL||'''Construction'''}}
 {{ShipDisplay|5|Emden|CL|Vampire|White-Black Partita|{{Gem}} 1180|||156}}
-{{ShipDisplay|5|Emden|CL|Spring|Moonsilver Union|{{Gem}} 900|||152}}
+{{ShipDisplay|5|Emden|CL|Festival|Moonsilver Union|{{Gem}} 900|||152}}
 {{ShipDisplay|5|Emden|CL|Work|Duet of Guiding Stars|{{Gem}} 1030|1|DYN|539}}
 {{ShipDisplay|4|Elbing|CL||'''Construction'''}}
 {{ShipDisplay|4|Elbing|CL|Vampire|The Throne of Misfortune|{{Gem}} 780|||156}}
@@ -1477,12 +1477,12 @@
 {{ShipDisplay|5|Prinz Eugen|CA|Bunny|Between Tipsiness and a Wager|{{Gem}} 1260|1|L2D|145}}
 {{ShipDisplay|5|Prinz Eugen|CA|Wedding|Symphonic Fate||1}}
 {{ShipDisplay|4|Deutschland|CA||'''Construction'''}}
-{{ShipDisplay|4|Deutschland|CA|Party|Dark Demon Princess||1}}
+{{ShipDisplay|4|Deutschland|CA|Event|Dark Demon Princess||1}}
 {{ShipDisplay|4|Deutschland|CA|Summer|Service Time?!|{{Gem}} 1080|||106}}
-{{ShipDisplay|4|Deutschland|CA|Party2|Demon Princess' Dark Hour Banquet|{{Gem}} 780|||115}}
+{{ShipDisplay|4|Deutschland|CA|Party|Demon Princess' Dark Hour Banquet|{{Gem}} 780|||115}}
 {{ShipDisplay|4|Deutschland|CA|Spring|Lantern-Lit Ruler|{{Gem}} 800|||128}}
 {{ShipDisplay|4|Admiral Graf Spee|CA||'''Construction'''}}
-{{ShipDisplay|4|Admiral Graf Spee|CA|School|Girl's Sunday|{{Gem}} 800|||103}}
+{{ShipDisplay|4|Admiral Graf Spee|CA|Event|Girl's Sunday|{{Gem}} 800|||103}}
 {{ShipDisplay|4|Admiral Graf Spee|CA|Casual|Peaceful Daily Life|{{Gem}} 700}}
 {{ShipDisplay|4|Admiral Graf Spee|CA|Party|A Novel Anniversary|{{Gem}} 780|||115}}
 {{ShipDisplay|4|Admiral Graf Spee|CA|Idol|World's♥Cutest|{{Gem}} 1100|||120}}
@@ -1570,9 +1570,9 @@
 {{ShipDisplay|6|Fritz Rumey|CV|Bunny|Schwarzes Kaninchen|{{Gem}} 1180|1|L2D|145}}
 {{ShipDisplay|5|U-81|SS||'''Construction'''}}
 {{ShipDisplay|5|U-81|SS|Party|Soft Serenade|{{Gem}} 880|||107}}
-{{ShipDisplay|5|U-81|SS|Spring|Lantern-Lit Full Moon|{{Gem}} 900|||152}}
+{{ShipDisplay|5|U-81|SS|Festival|Lantern-Lit Full Moon|{{Gem}} 900|||152}}
 {{ShipDisplay|5|U-47|SS||'''Construction'''}}
-{{ShipDisplay|5|U-47|SS|Casual|Rookie Rider|{{Gem}} 880|||105}}
+{{ShipDisplay|5|U-47|SS|Bike|Rookie Rider|{{Gem}} 880|||105}}
 {{ShipDisplay|5|U-47|SS|Party|Eigenen Raum|{{Gem}} 880|||115}}
 {{ShipDisplay|5|U-47|SS|Maid|Urban Maid|{{Gem}} 800}}
 {{ShipDisplay|5|U-47|SS|Vampire|Sanguine Moon Sojourn|{{Gem}} 880|||156}}
@@ -1589,12 +1589,12 @@
 {{ShipDisplay|4|U-522|SS||'''Construction'''}}
 {{ShipDisplay|4|U-110|SS||'''Construction'''}}
 {{ShipDisplay|4|U-110|SS|School|Kleiner Hai|{{Gem}} 780|1||103}}
-{{ShipDisplay|4|U-110|SS|Party|A Cute, Sharky Reverie|{{Gem}} 800|||135}}
+{{ShipDisplay|4|U-110|SS|Casual|A Cute, Sharky Reverie|{{Gem}} 800|||135}}
 {{ShipDisplay|4|U-110|SS|Idol|Garnished Supershark|{{Gem}} 800|||120}}
 {{ShipDisplay|4|U-110|SS|New Year|New Year, Small Shark|{{Gem}} 780|||126}}
 {{ShipDisplay|4|U-110|SS|Spring|Springtime Shark|{{Gem}} 800|||152}}
 {{ShipDisplay|5|U-96|SS||'''Construction'''}}
-{{ShipDisplay|5|U-96|SS|Home Relaxation|Secret Gaming Session|{{Gem}} 880|||109}}
+{{ShipDisplay|5|U-96|SS|Casual|Secret Gaming Session|{{Gem}} 880|||109}}
 {{ShipDisplay|5|U-96|SS|Sport|How Heavy Are Those Barbells?|{{Gem}} 880|||112}}
 {{ShipDisplay|5|U-96|SS|RaceQueen|Wolfen Dolly|{{Gem}} 980||DYN|186}}
 {{ShipDisplay|5|U-37|SS||'''Construction'''}}
@@ -1609,7 +1609,7 @@
 {{ShipDisplay|4|U-31|SS|School|Let's Go Home|{{Gem}} 780|||185}}
 {{ShipDisplay|5|U-552|SS||'''Construction'''}}
 {{ShipDisplay|5|U-552|SS|Special Exercise|Special Sightseeing Service|{{Gem}} 880|1||170}}
-{{ShipDisplay|4|Z23|DD|Home Relaxation|Keeper of the Comf-Fort||1||109}}
+{{ShipDisplay|4|Z23|DD|Bluray2|Keeper of the Comf-Fort||1||109}}
 {{ShipDisplay|4|Z23|DD|RPG|Upgrade Failure?!|{{Gem}} 780|1||158}}
 {{ShipDisplay|4|Z23|DD|Party2|Tanz der Blumen|{{Gem}} 780|||136}}
 {{ShipDisplay|4|Z23|DD|Spring|Inky Antics|{{Gem}} 800|1||144}}
@@ -1799,7 +1799,7 @@
 {{ShipDisplay|5|Littorio|BB||'''Construction'''}}
 {{ShipDisplay|5|Littorio|BB|Summer|The Glory of Naples|{{Gem}} 880|||106}}
 {{ShipDisplay|5|Littorio|BB|Party|Calabria Aurea|{{Gem}} 880|||136}}
-{{ShipDisplay|5|Littorio|BB|Home Relaxation|Lounging Emerald|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Littorio|BB|Casual|Lounging Emerald|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Littorio|BB|Work|Sitting in the Rain|{{Gem}} 880|||169}}
 {{ShipDisplay|5|Roma|BB||'''Construction'''}}
 {{ShipDisplay|5|Roma|BB|Dance|White Heron of Darkest Night|{{Gem}} 1200||L2D|159}}
@@ -1807,7 +1807,7 @@
 {{ShipDisplay|3|Conte di Cavour|BB||'''Construction'''}}
 {{ShipDisplay|3|Conte di Cavour|BB|Summer|Fierce Beachside Battle|{{Gem}} 780|||106}}
 {{ShipDisplay|4|Giulio Cesare|BB||'''Construction'''}}
-{{ShipDisplay|4|Giulio Cesare|BB|Home Relaxation|Fitness Master|{{Gem}} 700}}
+{{ShipDisplay|4|Giulio Cesare|BB|Casual|Fitness Master|{{Gem}} 700}}
 {{ShipDisplay|4|Giulio Cesare|BB|Summer|High Tide Under the Sunlight|{{Gem}} 780|||133}}
 {{ShipDisplay|4|Andrea Doria|BB||'''Construction'''}}
 {{ShipDisplay|4|Andrea Doria|BB|Work|Have a Safe Flight|{{Gem}} 780|||170}}
@@ -1834,25 +1834,25 @@
 {{ShipDisplay|5|Vittorio Cuniberti|DD||'''Construction'''}}
 {{ShipDisplay|5|Vittorio Cuniberti|DD|Maid|On the Habits of Cats|{{Gem}} 880|1||185}}
 {{ShipDisplay|4|Grozny|DD||'''Construction'''}}
-{{ShipDisplay|4|Grozny|DD|Special Exercise|Bad Bunny Behind Bars|{{Gem}} 1080|||130}}
-{{ShipDisplay|4|Grozny|DD|Home Relaxation|Bunny Remodeling Plan?|{{Gem}} 780|||109}}
-{{ShipDisplay|4|Grozny|DD|Special Exercise2|Shadowy Syndicate Showdown|{{Gem}} 1080|||154}}
+{{ShipDisplay|4|Grozny|DD|Prison|Bad Bunny Behind Bars|{{Gem}} 1080|||130}}
+{{ShipDisplay|4|Grozny|DD|Casual|Bunny Remodeling Plan?|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Grozny|DD|Special Exercise|Shadowy Syndicate Showdown|{{Gem}} 1080|||154}}
 {{ShipDisplay|4|Grozny|DD|Spring|Tea Party with Królik|{{Gem}} 780|||157}}
 {{ShipDisplay|4|Grozny|DD|Hot Springs|Bunny in the Banya|{{Gem}} 1080|||167}}
 {{ShipDisplay|4|Minsk|DD||'''Construction'''}}
-{{ShipDisplay|4|Minsk|DD|Special Exercise|Thunderous Jailor|{{Gem}} 780|||130}}
+{{ShipDisplay|4|Minsk|DD|Prison|Thunderous Jailor|{{Gem}} 780|||130}}
 {{ShipDisplay|5|Tashkent|DD||'''Construction'''}}
-{{ShipDisplay|5|Tashkent|DD|Special Exercise|The Bound Cruiser|{{Gem}} 880|||130}}
-{{ShipDisplay|5|Tashkent|DD|Home Relaxation|The Blue Snoozer|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Tashkent|DD|Prison|The Bound Cruiser|{{Gem}} 880|||130}}
+{{ShipDisplay|5|Tashkent|DD|Casual|The Blue Snoozer|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Tashkent|DD|Party|The Sprite's Snapshot|{{Gem}} 980||DYN|146}}
 {{ShipDisplay|5|Tashkent μ|DD||'''Construction'''}}
 {{ShipDisplay|4|Stremitelny|DD||'''Construction'''}}
-{{ShipDisplay|4|Stremitelny|DD|Home Relaxation|No Snow No Life|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Stremitelny|DD|Casual|No Snow No Life|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Stremitelny|DD|Travel|Nurse on the Night Shift||1||309}}
 {{ShipDisplay|4|Gremyashchy|DD||'''Construction'''}}
-{{ShipDisplay|4|Gremyashchy|DD|Home Relaxation|A Daytime Delight is in a Book|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Gremyashchy|DD|Casual|A Daytime Delight is in a Book|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Gromky|DD||'''Construction'''}}
-{{ShipDisplay|4|Gromky|DD|Home Relaxation|Morning's Beckoning|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Gromky|DD|Casual|Morning's Beckoning|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Soobrazitelny|DD||'''Construction'''}}
 {{ShipDisplay|4|Soobrazitelny|DD|Special Exercise|The Machinery of Life|{{Gem}} 780|||154}}
 {{ShipDisplay|5|Kiev|DD||'''Construction'''}}
@@ -1876,19 +1876,19 @@
 {{ShipDisplay|4|Pamiat' Merkuria|CL|Event|Pick and Choose!||1||185}}
 {{ShipDisplay|4|Pamiat' Merkuria|CL|Kai|Pamiat' Merkuria (Retrofit)||1}}
 {{ShipDisplay|5|Chapayev|CL||'''Construction'''}}
-{{ShipDisplay|5|Chapayev|CL|Special Exercise|The Captive Cavalier|{{Gem}} 880|||130}}
-{{ShipDisplay|5|Chapayev|CL|Home Relaxation|White Cavalier's Respite|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Chapayev|CL|Prison|The Captive Cavalier|{{Gem}} 880|||130}}
+{{ShipDisplay|5|Chapayev|CL|Casual|White Cavalier's Respite|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Chapayev|CL|Festival|Indigo & Lantern-Lit Summer Night|{{Gem}} 880|1||114}}
 {{ShipDisplay|5|Chapayev|CL|Party|Melody of the White Cavalier|{{Gem}} 900|||159}}
 {{ShipDisplay|5|Kirov|CL||'''Construction'''}}
-{{ShipDisplay|5|Kirov|CL|Home Relaxation|Blend R|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Kirov|CL|Casual|Blend R|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Kirov|CL|Special Exercise|Drifting Justice|{{Gem}} 1180|||154}}
 {{ShipDisplay|5|Kirov|CL|Sport|High Jump Star|{{Gem}} 880|||112}}
 {{ShipDisplay|5|Kuybyshev|CL||'''Construction'''}}
 {{ShipDisplay|5|Kuybyshev|CL|Spring|Maestro of Sterling Strings|{{Gem}} 900|||152}}
 {{ShipDisplay|5|Kuybyshev|CL|Bunny|Rainy Day Blues|{{Gem}} 880|1||145}}
 {{ShipDisplay|4|Murmansk|CL||'''Construction'''}}
-{{ShipDisplay|4|Murmansk|CL|Home Relaxation|Sceneries of Pure Snow|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Murmansk|CL|Casual|Sceneries of Pure Snow|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Murmansk|CL|Spring|Chamber of Fragrance|{{Gem}} 880|1|DYN|157}}
 {{ShipDisplay|5|Voroshilov|CL||'''Construction'''}}
 {{ShipDisplay|5|Voroshilov|CL|Hot Springs|Devoted as the Warm Snow|{{Gem}} 980||DYN|142}}
@@ -1900,7 +1900,7 @@
 {{ShipDisplay|4|Bogatyr|CL||'''Construction'''}}
 {{ShipDisplay|4|Bogatyr|CL|Spring|Emotional Data Maintenance|{{Gem}} 950|1|DYN|144}}
 {{ShipDisplay|5|Tallinn|CA||'''Construction'''}}
-{{ShipDisplay|5|Tallinn|CA|Home Relaxation|Nostalgic Pilsner|{{Gem}} 880|||136}}
+{{ShipDisplay|5|Tallinn|CA|Casual|Nostalgic Pilsner|{{Gem}} 880|||136}}
 {{ShipDisplay|5|Tallinn|CA|Special Exercise|As You Say, Ma'am!|{{Gem}} 880|||154}}
 {{ShipDisplay|5|Tallinn|CA|Spring|Night of Full Moon and Overflowing Love|{{Gem}} 980|1|DYN|102}}
 {{ShipDisplay|5|Kursk|CA||'''Construction'''}}
@@ -1916,10 +1916,10 @@
 {{ShipDisplay|6|Sovetsky Soyuz|BB|NinjaForm2|Stringed Interrogation||1|DUAL|172}}
 {{ShipDisplay|6|Sovetsky Soyuz|BB|Ninja|Stringed Interrogation|{{Gem}} 1680|1|DUAL|142}}
 {{ShipDisplay|5|Sovetskaya Belorussiya|BB||'''Construction'''}}
-{{ShipDisplay|5|Sovetskaya Belorussiya|BB|Home Relaxation|Relaxation Stratagem|{{Gem}} 880|||136}}
+{{ShipDisplay|5|Sovetskaya Belorussiya|BB|Casual|Relaxation Stratagem|{{Gem}} 880|||136}}
 {{ShipDisplay|5|Sovetskaya Belorussiya|BB|Summer|Ripples and a Fluttering Veil|{{Gem}} 880|1||106}}
 {{ShipDisplay|5|Sovetskaya Rossiya|BB||'''Construction'''}}
-{{ShipDisplay|5|Sovetskaya Rossiya|BB|Special Exercise|The Lackadaisical Lookout|{{Gem}} 880|||130}}
+{{ShipDisplay|5|Sovetskaya Rossiya|BB|Prison|The Lackadaisical Lookout|{{Gem}} 880|||130}}
 {{ShipDisplay|4|Arkhangelsk|BB||'''Construction'''}}
 {{ShipDisplay|4|Arkhangelsk|BB|Special Exercise|Grandiose Getaway|{{Gem}} 780|||154}}
 {{ShipDisplay|4|Arkhangelsk|BB|RPG|Supporting Sorceress|{{Gem}} 880|1|DYN|177}}
@@ -1944,24 +1944,24 @@
 {{ShipDisplay|5|Dmitri Donskoi|CL|Bunny|Bedside Bunny|{{Gem}} 880|1||185}}
 {{ShipDisplay|5|Le Triomphant|DD||'''Construction'''}}
 {{ShipDisplay|3|Forbin|DD||'''Construction'''}}
-{{ShipDisplay|3|Forbin|DD|Casual|Fleur Blanche|{{Gem}} 700}}
+{{ShipDisplay|3|Forbin|DD|Misc|Fleur Blanche|{{Gem}} 700}}
 {{ShipDisplay|3|Forbin|DD|School|École de Chevalier|{{Gem}} 780|||103}}
 {{ShipDisplay|3|Forbin|DD|Party|Feast of Champagne|{{Gem}} 800|||135}}
 {{ShipDisplay|3|Forbin|DD|Wedding|Fleur de Mariée||1}}
 {{ShipDisplay|3|Forbin|DD|Kai|Forbin (Retrofit)||1}}
 {{ShipDisplay|4|Le Téméraire|DD||'''Construction'''}}
 {{ShipDisplay|4|Le Téméraire|DD|Summer|Summery Temeraire!|{{Gem}} 780|||106}}
-{{ShipDisplay|4|Le Téméraire|DD|Home Relaxation|Dreamy Dolce|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Le Téméraire|DD|Le Casual|Dreamy Dolce|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Le Téméraire|DD|Sport|Cheering Star|{{Gem}} 780|1||112}}
 {{ShipDisplay|4|L'Opiniâtre|DD||'''Construction'''}}
 {{ShipDisplay|4|L'Opiniâtre|DD|Summer|Beachside Magician|{{Gem}} 780|||106}}
 {{ShipDisplay|5|Le Hardi|DD||'''Construction'''}}
 {{ShipDisplay|5|Le Hardi|DD|Hot Springs|Sticky Situation|{{Gem}} 880|1||191}}
 {{ShipDisplay|5|Le Terrible|DD||'''Construction'''}}
-{{ShipDisplay|5|Le Terrible|DD|Home Relaxation|Silence, Slumber, and Solace|{{Gem}} 880|||109}}
+{{ShipDisplay|5|Le Terrible|DD|Le Casual|Silence, Slumber, and Solace|{{Gem}} 880|||109}}
 {{ShipDisplay|5|Le Terrible|DD|Summer|Sunlight, Seaspray, and Sanctity||1||133}}
 {{ShipDisplay|4|Maillé Brézé|DD||'''Construction'''}}
-{{ShipDisplay|4|Maillé Brézé|DD|Home Relaxation|The Noble Knight's Last Stand|{{Gem}} 780|||109}}
+{{ShipDisplay|4|Maillé Brézé|DD|Casual|The Noble Knight's Last Stand|{{Gem}} 780|||109}}
 {{ShipDisplay|4|Maillé Brézé|DD|Party|Sugary Sabbatical|{{Gem}} 780|||146}}
 {{ShipDisplay|4|Le Téméraire μ|DD||'''Construction'''}}
 {{ShipDisplay|4|Émile Bertin|CL||'''Construction'''}}
@@ -2029,7 +2029,7 @@
 {{ShipDisplay||Bismarck|BB}}
 {{ShipDisplay||Tester|BB}}
 {{ShipDisplay||Observer|BB}}
-{{ShipDisplay||Tone|BB}}
+{{ShipDisplay||Chikuma|BB|Original|Tone||1}}
 {{ShipDisplay||Kirishima|BB}}
 {{ShipDisplay||Mogami|BB}}
 {{ShipDisplay||Atago|BB}}
@@ -2062,7 +2062,7 @@
 {{ShipDisplay||Blanc|DD|Memory|Blanc||1}}
 {{ShipDisplay||Vert|CV|Memory|Vert||1}}
 {{ShipDisplay||Glorious|CV}}
-{{ShipDisplay||Great Fox's Respite}}
+{{ShipDisplay||Great Fox's Respite||Sleepy|Great Fox's Respite||1}}
 {{ShipDisplay||Helena}}
 {{ShipDisplay||North Carolina}}
 {{ShipDisplay||Washington}}
@@ -2387,7 +2387,7 @@
 {{ShipDisplay|6|Mogador|DD|Summer|Locker Room Lechery|{{Gem}} 1180|1|L2D|164}}
 {{ShipDisplay|6|Mogador|DD|Hospital|Olfactory Nursery Call|{{Gem}} 1180|1|L2D|308}}
 {{ShipDisplay|5|Le Malin|DD||'''Construction'''}}
-{{ShipDisplay|5|Le Malin|DD|Home Relaxation|Sleepy Sunday|{{Gem}} 800}}
+{{ShipDisplay|5|Le Malin|DD|Le Casual|Sleepy Sunday|{{Gem}} 800}}
 {{ShipDisplay|5|Le Malin|DD|Summer|Mercredi at the Secret Base|{{Gem}} 1180|||106}}
 {{ShipDisplay|5|Le Malin|DD|Bunny|Listless Lapin|{{Gem}} 1180|||145}}
 {{ShipDisplay|5|Le Malin μ|DD||'''Construction'''}}
@@ -2547,7 +2547,7 @@
 {{ShipDisplay|5|Green Heart|CV||'''Construction'''}}
 {{ShipDisplay|5|Green Heart|CV|Collab|Goddesses' Moment|{{Gem}} 880|1||204}}
 {{ShipDisplay|4|Kizuna AI|DD||'''Construction'''}}
-{{ShipDisplay|4|Kizuna AI|DD|Festival|Festive Kizuna AI|{{Gem}} 780|1||114}}
+{{ShipDisplay|4|Kizuna AI|DD|Kizuna|Festive Kizuna AI|{{Gem}} 780|1||114}}
 {{ShipDisplay|5|Elegant Kizuna AI|CA||'''Construction'''}}
 {{ShipDisplay|5|Anniversary Kizuna AI|CV||'''Construction'''}}
 {{ShipDisplay|5|Super Gamer Kizuna AI|BB||'''Construction'''}}
@@ -2556,13 +2556,13 @@
 {{ShipDisplay|5|Tokino Sora|CV||'''Construction'''}}
 {{ShipDisplay|5|Tokino Sora|CV|Summer|Under the Clear Sky|{{Gem}} 900|1||106}}
 {{ShipDisplay|5|Minato Aqua|SS||'''Construction'''}}
-{{ShipDisplay|5|Minato Aqua|SS|Home Relaxation|Marine Maid|{{Gem}} 900|1||124}}
+{{ShipDisplay|5|Minato Aqua|SS|Maid|Marine Maid|{{Gem}} 900|1||124}}
 {{ShipDisplay|4|Natsuiro Matsuri|DD||'''Construction'''}}
-{{ShipDisplay|4|Natsuiro Matsuri|DD|Home Relaxation|Matsuri's Day Off|{{Gem}} 800|1||122}}
+{{ShipDisplay|4|Natsuiro Matsuri|DD|Summer|Matsuri's Day Off|{{Gem}} 800|1||122}}
 {{ShipDisplay|4|Nakiri Ayame|CA||'''Construction'''}}
 {{ShipDisplay|4|Nakiri Ayame|CA|Summer|Summertime Nakiri|{{Gem}} 800|1||106}}
 {{ShipDisplay|4|Murasaki Shion|CVL||'''Construction'''}}
-{{ShipDisplay|4|Murasaki Shion|CVL|Home Relaxation|Virtual Magician|{{Gem}} 800|1||123}}
+{{ShipDisplay|4|Murasaki Shion|CVL|Magician|Virtual Magician|{{Gem}} 800|1||123}}
 {{ShipDisplay|4|Ookami Mio|CV||'''Construction'''}}
 {{ShipDisplay|4|Ookami Mio|CV|Summer|Summer Vacation|{{Gem}} 800|1||106}}
 {{ShipDisplay|5|Marie Rose|DD||'''Construction'''}}
@@ -2615,8 +2615,8 @@
 {{ShipDisplay|5|Rikka Takarada|CL|Casual|Blue Sky Station|{{Gem}} 900|1||112}}
 {{ShipDisplay|5|Rikka Takarada|CL|Home Relaxation|Bedroom Attire|{{Gem}} 900|1||109}}
 {{ShipDisplay|5|Akane Shinjo|BB||'''Construction'''}}
-{{ShipDisplay|5|Akane Shinjo|BB|Home Relaxation|A Vacation Just for Two|{{Gem}} 900|1||109}}
-{{ShipDisplay|5|Akane Shinjo|BB|Home Relaxation2|Room of Secrets|{{Gem}} 900|1||109}}
+{{ShipDisplay|5|Akane Shinjo|BB|Casual|A Vacation Just for Two|{{Gem}} 900|1||109}}
+{{ShipDisplay|5|Akane Shinjo|BB|Home Relaxation|Room of Secrets|{{Gem}} 900|1||109}}
 {{ShipDisplay|4|Hass|CL||'''Construction'''}}
 {{ShipDisplay|4|Hass|CL|Casual|Seaside Scoop!|{{Gem}} 800|1||148}}
 {{ShipDisplay|4|Namiko|CA||'''Construction'''}}
