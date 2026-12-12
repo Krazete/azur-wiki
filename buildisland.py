@@ -110,6 +110,8 @@ def main():
 
     lines = []
     for sid in sects:
+        if re.match(r'.+?}}{{.+?', sects[sid][-1]): # for multiple shipgirls
+            sects[sid][-1] = 'style="white-space:nowrap"|' + sects[sid][-1]
         lines += sects[sid] + ['-']
     with open('output/island.wiki', 'w', encoding='utf-8') as fp:
         fp.write('\n'.join(['|{}'.format(line) for line in lines]))
