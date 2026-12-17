@@ -34,6 +34,7 @@ fix_section = {
     'Scorching Summer Wavechasers': 'Scorching Summer Wavechasers',
     'Tales of the Paranormal': 'One-Time Missions',
     'A Slightly Paranormal State of Affairs': 'A Slightly Paranormal State of Affairs',
+    'To You, My Hero': 'One-Time Missions',
 }
 
 def build_page():

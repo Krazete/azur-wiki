@@ -115,7 +115,7 @@ def build_medal():
         rank = medals[icon]['rank']
         condition = medals[icon]['condition']
         condition = re.sub(r'"(.+?)"', '[[\g<1>]]', condition)
-        condition = re.sub(r'(stickers (?:from|in) )([\w\s\':&!]+)', '\g<1>[[\g<2>]]', condition)
+        condition = re.sub(r'(stickers (?:from|in) )([\w\s\',:&!]+)', '\g<1>[[\g<2>]]', condition)
         condition = re.sub(r'\[\[(?:the )?(.+?) event\]\]', '[[\g<1>]]', condition)
         for pattern in condition_fixes:
             fix = condition_fixes[pattern]

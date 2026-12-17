@@ -124,7 +124,7 @@ if __name__ == '__main__':
     lastroot = None
     lastship = None
     for root, dirs, files in os.walk('Texture2D'):
-        if '_UPLOADED_' in root:
+        if re.match(r'(Texture2D|Sprite)[/\\](_UPLOADED_|ui)([/\\].+)?', root):
             continue
         if root != lastroot:
             py += '\n'
