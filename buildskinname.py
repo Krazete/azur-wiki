@@ -95,7 +95,10 @@ fixes = {
     'nichao_hei': {'base': 'nichao'}, # ??????
     'npckenisibao_alter': {'base': 'Königsberg META'},
     'npclingmin_alter': {'base': 'Soobrazitelny META'},
+    'npcnuomandi': {'base': 'Normandie'},
+    'npcqiaozhilaige': {'base': 'Georges Leygues'},
     'npcyibei_alter': {'base': 'Elbe META'},
+    'npcz46_alter': {'base': 'Z46 META'},
     'qiye_dark': {'base': 'Enterprise META'}, # not shadow
     'qiye_dark_shadow': {'base': 'Enterprise META'},
     'rightchicheng_alter': {'base': 'Akagi META (Amagi)'},
@@ -124,6 +127,7 @@ fixes = {
     'z19': {'base': 'Z19'},
     'z20': {'base': 'Z20'},
     'z21': {'base': 'Z21'},
+    'z46_alter': {'base': 'Z46 META'},
     # type only
     'adiliao_3': {'type': 7}, # Attilio Regolo
     'afuleer_2': {'type': 'Prison'}, # Avrora
