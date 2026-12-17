@@ -603,7 +603,7 @@ def build_skinnames():
     with open('output/skinname.json', 'w', encoding='utf-8') as fp:
         json.dump({x: jsonfile[x][1] for x in jsonfile}, fp, ensure_ascii=False, indent=4)
     with open('output/slashname.json', 'w', encoding='utf-8') as fp:
-        json.dump({x: jsonfile[x][2] for x in jsonfile}, fp, ensure_ascii=False, indent=4)
+        json.dump({x: jsonfile[x][2] for x in jsonfile}, fp, ensure_ascii=False, indent=4, sort_keys=True)
     with open('output/skintemplate.wiki', 'w', encoding='utf-8') as fp:
         fp.write('\n'.join(wikifile))
 
