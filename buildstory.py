@@ -510,6 +510,9 @@ bgnames = {
     'wuaihuilang': 'Tempesta and the Corridor of Fog',
     '2.5ds': 'It\'s Showtime! Angels\' Azur Stage - Club Exhibition',
     'zhenlixueyuan': 'The Transfer Student of Veritas Academy',
+    'logo_jinghuan': 'Liga de Pedrería',
+    # 'world_shop_bg': 'World Shop', # doesn't work; pattern doesn't match
+    'holyiris': 'To You, My Hero',
     # Project Identity
     'project_tb': 'Project Identity TB',
     'project_oceana': 'Project Identity Oceana',
