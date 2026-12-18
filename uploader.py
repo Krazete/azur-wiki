@@ -75,6 +75,20 @@ for paintingname in shipnames: # base names only
         ships.append(shipnames[paintingname])
 ships.sort(key=lambda ship: len(ship), reverse=True)
 
+trash = [
+    'CNBanner',
+    'CNChibi',
+    'CNChibiIcon', # redundant
+    'CNIcon',
+    'CNShipyardIcon',
+    'Form2Chibi',
+    'Form2ChibiIcon', # redundant
+    'KeepsakeSelectIcon',
+    'KeepsakeShopIcon',
+    'NPC',
+    'Shadow',
+]
+
 patterns = {
     r'/activitybanner/': '[[Category:Event banners]]',
     r'/activitymedal/': '[[Category:Commemorative Album stickers]]',
@@ -144,6 +158,10 @@ if __name__ == '__main__':
                         if lastship:
                             py += '\n'
                         lastship = ship
+                    for suffix in trash:
+                        if suffix in path:
+                            py += '# '
+                            break
                 else:
                     for pattern in patterns:
                         if re.search(pattern, path):

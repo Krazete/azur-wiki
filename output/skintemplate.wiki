@@ -2516,9 +2516,9 @@
 {{ShipDisplay||Ormrinn Langi||Shadow|？？？||1}}
 {{ShipDisplay||nichao||Shadow|？？？||1}}
 {{ShipDisplay||Clemenceau META|| NPC|Clemenceau META||1}}
-{{ShipDisplay||Normandie|| NPC|？？？||1}}
-{{ShipDisplay||Georges Leygues|| NPC|？？？||1}}
-{{ShipDisplay||Z46 META|| NPC|？？？||1}}
+{{ShipDisplay||Normandie||Shadow NPC|？？？||1}}
+{{ShipDisplay||Georges Leygues||Shadow NPC|？？？||1}}
+{{ShipDisplay||Z46 META||Shadow NPC|？？？||1}}
 {{ShipDisplay||Z46 META}}
 {{ShipDisplay||Omitter|CB}}
 {{ShipDisplay||Tester|BB}}

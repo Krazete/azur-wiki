@@ -2517,9 +2517,9 @@
   900563    0    0 NPC  changshehao_hei                  Ormrinn LangiShadow
   900564    0    0 NPC  nichao_hei                       nichaoShadow
   900565    0    0 NPC  npckelaimengsuo_alter            Clemenceau META NPC
-  900566    0    0 NPC  npcnuomandi                      Normandie NPC
-  900567    0    0 NPC  npcqiaozhilaige                  Georges Leygues NPC
-  900568    0    0 NPC  npcz46_alter                     Z46 META NPC
+  900566    0    0 NPC  npcnuomandi                      NormandieShadow NPC
+  900567    0    0 NPC  npcqiaozhilaige                  Georges LeyguesShadow NPC
+  900568    0    0 NPC  npcz46_alter                     Z46 METAShadow NPC
   900569    0    0 NPC  z46_alter                        Z46 META
   900570    0    0 NPC  qingchuzhe                       Omitter
   900571    0    0 NPC  unknown1                         Tester

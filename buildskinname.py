@@ -95,10 +95,7 @@ fixes = {
     'nichao_hei': {'base': 'nichao'}, # ??????
     'npckenisibao_alter': {'base': 'Königsberg META'},
     'npclingmin_alter': {'base': 'Soobrazitelny META'},
-    'npcnuomandi': {'base': 'Normandie'},
-    'npcqiaozhilaige': {'base': 'Georges Leygues'},
     'npcyibei_alter': {'base': 'Elbe META'},
-    'npcz46_alter': {'base': 'Z46 META'},
     'qiye_dark': {'base': 'Enterprise META'}, # not shadow
     'qiye_dark_shadow': {'base': 'Enterprise META'},
     'rightchicheng_alter': {'base': 'Akagi META (Amagi)'},
@@ -350,8 +347,11 @@ fixes = {
     'npclingyangzhe3_2': {'base': 'Navi', 'type': 'Home RelaxationWithoutBG'},
     'npcluyijiushi_4': {'base': 'Saint Louis', 'type': 6},
     'npcmalilan_3': {'base': 'Maryland', 'type': 6},
+    'npcnuomandi': {'base': 'Normandie', 'type': 'Shadow'},
+    'npcqiaozhilaige': {'base': 'Georges Leygues', 'type': 'Shadow'},
     'npcshi_3': {'base': 'Lion', 'type': 'SpookyShadow'},
     'npcyanusi_7': {'base': 'Janus', 'type': 6},
+    'npcz46_alter': {'base': 'Z46 META', 'type': 'Shadow'},
     'qiabayefu_dark': {'base': 'Chapayev', 'type': 'Shadow'},
     'salana_2': {'base': 'Saraana', 'type': 'Collab'},
     'shuixingjinian_dark': {'base': 'Pamiat\' Merkuria', 'type': 'Shadow'},

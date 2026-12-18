@@ -56,11 +56,17 @@ regexsubs = {
 }
 
 shipassets = {
+    # keepsakes
+    'cgpainting': '{}', # bigger; prefer over azur-paint extracted sprite
+    'cgpaintingicon': '{}SelectIcon', # trash; thumbnail in keepsake selection menu
+    'cgpaintingshopicon': '{}ShopIcon', # trash; thumbnail in shop menu
+    'cgpaintingvitaeicon': '{}ShipyardIcon', # secretary selection portrait
+    # skins
     'herohrzicon': '{}Banner',
     'qicon': '{}ChibiIcon',
     'shipmodels': '{}Chibi',
     'shipyardicon': '{}ShipyardIcon',
-    'squareicon': '{}Icon'
+    'squareicon': '{}Icon',
 }
 
 ignored = [ # only directories of depth 1-2
@@ -143,7 +149,12 @@ for obj in assetbundles.objects:
         elif parent.name in shipassets:
             template = shipassets[parent.name]
             parent = Path(parent.parent, 'SHIP')
-            shipname = re.sub(':', '', shipnames.get(asset.m_Name.lower().replace('_hx', ''), asset.m_Name))
+            shipname = re.sub(':', '', shipnames.get(
+                re.sub(r'^cg_(.+?)_\d+$', '\g<1>', asset.m_Name.lower().replace('_hx', '')),
+                asset.m_Name
+            ))
+            if asset.m_Name.lower().startswith('cg_'):
+                shipname += 'Keepsake'
             if '_hx' in asset.m_Name:
                 shipname += 'CN'
             outpath = Path(parent, template.format(shipname))
