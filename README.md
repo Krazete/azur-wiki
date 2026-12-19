@@ -59,4 +59,7 @@ python -m buildtask # build event missions tables
 python -m builddrawingbook # export drawingbooks (images and Template:DrawingBook wikitext)
 
 python -m buildsirenquote # build quote pages for special secretaries
+
+python -m queskin # find wiki gallery pages with missing CN/JP skin names
+python -m queskin -e # edit wiki pages with missing names
 ```
