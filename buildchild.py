@@ -61,10 +61,11 @@ def filter_data(key, condition):
 def chart_items():
     items = child['resource'] | child['attr']
     colindex = {}
-    table = [['Item', 'Activity', 'Time']]
+    table = [['Item', 'Activity', 'Time', 'Icon']]
     for i, iid in enumerate(items):
-        table[0].append(items[iid]['name'])
-        colindex[iid] = i
+        if 'name' in items[iid]:
+            table[0].append(items[iid]['name'])
+            colindex[iid] = i
     for iid in child['item']:
         item = child['item'][iid]
         table.append([item['name']])
@@ -118,6 +119,8 @@ def chart_items():
     save_csv('item', table)
     return save_wikitable('item', table)
 
+# chart_items()
+
 def chart_arbitrary(key, idkey):
     for intid in child[key]['all']:
         id = str(intid)
@@ -125,13 +128,11 @@ def chart_arbitrary(key, idkey):
 
 def chart_polaroids():
     table = [['Group', 'ID', 'Title', 'Stage', 'Personality', 'Location']]
-    for id in child['polaroid']:
-        gid = 0
-        for gidstr in child['x']:
-            if id in child['x'][gidstr]:
-                gid = int(gidstr)
-
-        polaroid = child['polaroid'][id]
+    for pid in child['polaroid']:
+        if int(pid) not in child['polaroid']['all']:
+            print('SKIP POLAROID:', pid)
+            continue
+        polaroid = child['polaroid'][pid]
 
         title = polaroid['title']
 
@@ -154,6 +155,7 @@ def chart_polaroids():
         locations = ', '.join(lset)
 
         table.append([gid - 100, id, title, stages, personalities, locations])
+        textures[polaroid['pic']].image.save('output/pp/{} {}.png'.format(id, title))
 
     save_csv('polaroid', table)
 
@@ -168,6 +170,8 @@ def chart_polaroids():
     save_wikitable('polo', gtable)
 
     return save_wikitable('polaroid', table)
+
+# chart_polaroids()
 
 def chart_endings():
     csv = 'Ending,Personality,Stat 1,Value,Stat 2,Value,Ability 1,Value,Ability 2,Value\n'
