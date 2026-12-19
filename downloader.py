@@ -7,7 +7,7 @@ from github import Github
 from uploader import signin
 from root import root
 
-repo = Github().get_repo('AzurLaneTools/AzurLaneData')
+repo = Github().get_repo('JustNagami/al-json')
 
 versionlog = {}
 if os.path.exists('versionlog.json'):

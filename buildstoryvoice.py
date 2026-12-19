@@ -13,7 +13,7 @@ def init_story():
             story[lang] = json.load(fp)
 
 def build_voices(lang, format_numbers):
-    '''Build a wikitable from AzurLaneData files and current wiki page info.'''
+    '''Build a wikitable from al-json files and current wiki page info.'''
     voice = {}
     for key in story[lang]:
         if isinstance(story[lang][key], list):

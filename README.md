@@ -2,7 +2,7 @@
 
 Tools I made to help me edit pages on the [Azur Lane Wiki](https://azurlane.koumakan.jp).
 
-Uses data from [AzurLaneData](https://github.com/AzurLaneTools/AzurLaneData).
+Uses data from [al-json](https://github.com/JustNagami/al-json).
 
 ## Setup
 ```sh

@@ -17,7 +17,7 @@ book = {}
 tb = False # set True to quick fix Project Identity issues
 
 def init_book():
-    '''Initializes `child` object with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `child` object with JSON files downloaded from al-json repo.'''
     subpaths = {
         'ShareCfg/memory_group': 'group',
         'ShareCfg/memory_template': 'memory',

@@ -31,7 +31,7 @@ ignorelist = [
 ]
 
 def init_skin():
-    '''Initializes `skinbox` object with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `skinbox` object with JSON files downloaded from al-json repo.'''
     with open(root + 'EN/ShareCfg/equip_skin_theme_template.json', 'r', encoding='utf-8') as fp:
         skinbox['theme'] = json.load(fp)
     with open(root + 'EN/ShareCfg/equip_skin_template.json', 'r', encoding='utf-8') as fp:
@@ -57,7 +57,7 @@ equiptype = {
 }
 
 def build_skinbox(tid=None):
-    '''Build a wikitable from AzurLaneData files.'''
+    '''Build a wikitable from al-json files.'''
     theme = skinbox['theme'].get(tid, {'name': 'NO THEME', 'ids': []})
     lines = [
         '{{{{EquipSkinTable|ThemeIcon={}_GearSkinBox.png|Theme={}'.format(

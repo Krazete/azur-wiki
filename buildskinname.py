@@ -384,7 +384,7 @@ fixes = {
 book = {}
 
 def init_book(lang='EN'):
-    '''Initializes `child` object with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `child` object with JSON files downloaded from al-json repo.'''
     files = {
         'ShareCfg/ship_skin_template': 'skin',
         'ShareCfg/name_code': 'code',

@@ -14,7 +14,7 @@ ignorelist = [
 ]
 
 def init_decorset(lang):
-    '''Initializes `decor` and `decoritem` objects with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `decor` and `decoritem` objects with JSON files downloaded from al-json repo.'''
     with open(root + '{}/ShareCfg/backyard_theme_template.json'.format(lang), 'r', encoding='utf-8') as fp:
         decorset['theme'] = json.load(fp)
     with open(root + '{}/ShareCfg/furniture_data_template.json'.format(lang), 'r', encoding='utf-8') as fp:
@@ -79,7 +79,7 @@ strint = [
 ]
 
 def build_decorset(tid, endbar):
-    '''Build a wikitable from AzurLaneData files.'''
+    '''Build a wikitable from al-json files.'''
     theme = decorset['theme'].get(tid, {
         'name': 'NO THEME',
         'desc': 'NO THEME',

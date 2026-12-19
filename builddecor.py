@@ -8,7 +8,7 @@ decor = {}
 decorshop = {}
 
 def init_decor():
-    '''Initializes `decor` object with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `decor` object with JSON files downloaded from al-json repo.'''
     for lang in ['CN', 'EN', 'JP']:
         with open(root + '{}/ShareCfg/backyard_theme_template.json'.format(lang), 'r', encoding='utf-8') as fp:
             decor[lang] = json.load(fp)
@@ -43,7 +43,7 @@ def formatTimes(time0, time1):
     return '{} - {}'.format(ft0, ft1)
 
 def build_decor():
-    '''Build a wikitable from AzurLaneData files and current wiki page info.'''
+    '''Build a wikitable from al-json files and current wiki page info.'''
     info = get_current_info()
     
     lines = [

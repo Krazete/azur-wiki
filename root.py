@@ -1,1 +1,1 @@
-root = ''
+root = '../al-json/'

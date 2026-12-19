@@ -10,7 +10,7 @@ from root import root
 child = {}
 
 def init_child():
-    '''Initializes `child` object with JSON files downloaded from AzurLaneData repo.'''
+    '''Initializes `child` object with JSON files downloaded from al-json repo.'''
     folder = 'EN/ShareCfg'
     for filename in os.listdir(folder):
         if filename.startswith('child_') and filename.endswith('.json'):
