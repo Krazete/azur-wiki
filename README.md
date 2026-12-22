@@ -60,6 +60,6 @@ python -m builddrawingbook # export drawingbooks (images and Template:DrawingBoo
 
 python -m buildsirenquote # build quote pages for special secretaries
 
-python -m queskin # find wiki gallery pages with missing CN/JP skin names
-python -m queskin -e # edit wiki pages with missing names
+python -m queskin -r # find wiki gallery pages with missing CN/JP skin names
+python -m queskin -w # edit wiki pages with missing names
 ```

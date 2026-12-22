@@ -1,19 +1,20 @@
 import json
 from argparse import ArgumentParser
+from root import root
 
-with open('EN\GameCfg\dungeon.json', 'rb') as fp:
+with open('{}/EN/GameCfg/dungeon.json'.format(root), 'rb') as fp:
     battlesims = json.load(fp)
-with open('EN\ShareCfg\memory_template.json', 'rb') as fp:
+with open('{}/EN/ShareCfg/memory_template.json'.format(root), 'rb') as fp:
     chapters = json.load(fp)
-with open('EN\ShareCfg\memory_group.json', 'rb') as fp:
+with open('{}/EN/ShareCfg/memory_group.json'.format(root), 'rb') as fp:
     memories = json.load(fp)
-with open('EN\ShareCfg\ship_skin_template.json', 'rb') as fp:
+with open('{}/EN/ShareCfg/ship_skin_template.json'.format(root), 'rb') as fp:
     skins = json.load(fp)
-with open('EN\sharecfgdata\ship_skin_template.json', 'rb') as fp:
+with open('{}/EN/sharecfgdata/ship_skin_template.json'.format(root), 'rb') as fp:
     skins2 = json.load(fp)
     for sid in skins2:
         skins[sid] = skins2[sid]
-# with open('EN\ShareCfg\enemy_data_statistics.json', 'rb') as fp: # non-playable enemies
+# with open('{}/EN/ShareCfg/enemy_data_statistics.json'.format(root), 'rb') as fp: # non-playable enemies
 #     enemies = json.load(fp)
 
 special_paintings = [
