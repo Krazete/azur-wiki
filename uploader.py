@@ -73,6 +73,7 @@ for paintingname in shipnames: # base names only
 ships.sort(key=lambda ship: len(ship), reverse=True)
 
 trash = [
+    'ASMR',
     'CNBanner',
     'CNChibi',
     'CNChibiIcon', # redundant

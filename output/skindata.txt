@@ -224,6 +224,7 @@
   102320    0    0      boyixi_idol                      Boise μ
   102330    0    0      fage                             Fargo
   102331   25  176      fage_2                           FargoWild West
+  102332   17  313      fage_3                           FargoMaid
   102340    0    0      shengtafei                       Santa Fe
   102341   15  309      shengtafei_2                     Santa FeHospital
   102350    0    0      pasadina                         Pasadena
@@ -889,6 +890,8 @@
   299051    6  133      pulimaosi_2                      PlymouthSummer
   299052   15  308      pulimaosi_3                      PlymouthHospital
   299060    0    0      dengken                          Duncan
+  299061   16  608      dengken_2                        DuncanBunny
+  299062   16  608      dengken_2_asmr                   DuncanBunnyASMR
   301010    0    0      chuixue                          Fubuki
   301011    4  103      chuixue_2                        FubukiSchool
   301012 9999    0      chuixue_4                        FubukiAtre
@@ -1447,6 +1450,7 @@
   399071   16  160      dashan_2                         DaisenBunny
   399072   24  177      dashan_3                         DaisenRPG
   399080    0    0      gaoliang                         Takahashi
+  399081   16  608      gaoliang_2                       TakahashiBunny
   401010    0    0      z1                               Z1
   401011    4  103      z1_2                             Z1School
   401019 9997    0      z1_g                             Z1Kai
@@ -1741,6 +1745,7 @@
   499100    0    0      meikelunbao                      Mecklenburg
   499101   17  156      meikelunbao_2                    MecklenburgMaid
   499110    0    0      makesi                           Max Immelmann
+  499111   16  145      makesi_2                         Max ImmelmannBunny
   501010    0    0      anshan                           An Shan
   501012    4  108      anshan_3                         An ShanSchool
   501019 9997    0      anshan_g                         An ShanKai
@@ -2114,6 +2119,8 @@
   805030    0    0      aersasi                          Alsace
   805031    6  539      aersasi_2                        AlsaceSummer
   805032   28  142      aersasi_3                        AlsaceNinja
+  805033   16  663      aersasi_4                        AlsaceBunny
+  805034   16  663      aersasi_5                        AlsaceBunnyForm2
   805040    0    0      nuomandi                         Normandie
   805041   16  607      nuomandi_2                       NormandieBunny
   806010    0    0      beilaosenlin                     Bois Belleau
@@ -2144,6 +2151,7 @@
   899040    0    0      beiyade                          Bayard
   899041   16  608      beiyade_2                        BayardBunny
   899050    0    0      baofengyu                        Orage
+  899051   16  193      baofengyu_2                      OrageBunny
   900001    0    0 NPC  kenisibao-ui                     KönigsbergUI
   900002    0    0 NPC  kaersilue                        Karlsruhe
   900003    0    0 NPC  kelong-ui                        KölnUI
@@ -2607,6 +2615,7 @@
  1199010    0    0      jinshi                           Gouden Leeuw
  1199011   17  116      jinshi_2                         Gouden LeeuwMaid
  1299010    0    0      waerpalaisuo                     Valparaíso
+ 1299011   17  663      waerpalaisuo_3                   ValparaísoMaid
  9600010    0    0      huangjiacaifu                    Royal Fortune
  9600011    8  156      huangjiacaifu_2                  Royal FortuneHalloween
  9600012    6  168      huangjiacaifu_3                  Royal FortuneSummer

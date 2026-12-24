@@ -223,6 +223,7 @@
 {{ShipDisplay|4|Boise μ|CL||'''Construction'''}}
 {{ShipDisplay|5|Fargo|CL||'''Construction'''}}
 {{ShipDisplay|5|Fargo|CL|Wild West|Dairy in the Dreary Sun|{{Gem}} 980||DYN|176}}
+{{ShipDisplay|5|Fargo|CL|Maid|Fargo's Special Service|{{Gem}} 1030|1|DYN|313}}
 {{ShipDisplay|5|Santa Fe|CL||'''Construction'''}}
 {{ShipDisplay|5|Santa Fe|CL|Hospital|The Rumor Mill Never Sleeps|{{Gem}} 880|1|DYN|309}}
 {{ShipDisplay|4|Pasadena|CL||'''Construction'''}}
@@ -389,7 +390,7 @@
 {{ShipDisplay|6|Yorktown II|CV|Summer|Bright-Sky Mermaid|{{Gem}} 980||DYN|164}}
 {{ShipDisplay|6|Yorktown II|CV|BunnyForm2|An Evening's Companionship||1|DUAL|145}}
 {{ShipDisplay|6|Yorktown II|CV|Bunny|An Evening's Companionship|{{Gem}} 1680|1|DUAL|145}}
-{{ShipDisplay|6|Yorktown II|CV|Home Relaxation|Peaceful Sleep, Tranquil Dreams||1|DYN|663}}
+{{ShipDisplay|6|Yorktown II|CV|Home Relaxation|Peaceful Sleep, Tranquil Dreams|{{Gem}} 980|1|DYN|663}}
 {{ShipDisplay|5|Intrepid|CV||'''Construction'''}}
 {{ShipDisplay|5|Intrepid|CV|Sport|One Intrepid Pitch|{{Gem}} 900|||132}}
 {{ShipDisplay|5|Hornet II|CV||'''Construction'''}}
@@ -479,7 +480,7 @@
 {{ShipDisplay|6|Kearsarge|BBV|Spring|Springtime Monitoring|{{Gem}} 980|1|DYN|302}}
 {{ShipDisplay|6|Kearsarge|BBV|Wedding|Code: OATH||1||545}}
 {{ShipDisplay|5|Halford|DD||'''Construction'''}}
-{{ShipDisplay|5|Halford|DD|Bunny|A Special Day with the Bunny Lord|{{Gem}} 980|1|DYN|150}}
+{{ShipDisplay|5|Halford|DD|Bunny|A Special Day with the Bunny Lord|{{Gem}} 980||DYN|150}}
 {{ShipDisplay|5|Kansas|BB||'''Construction'''}}
 {{ShipDisplay|5|Kansas|BB|Bunny|Late-Night Leisure|{{Gem}} 1000|1|DYN|161}}
 {{ShipDisplay|3|Amazon|DD||'''Construction'''}}
@@ -888,6 +889,8 @@
 {{ShipDisplay|6|Plymouth|CL|Summer|Heart-Throbbing Refreshment|{{Gem}} 880|||133}}
 {{ShipDisplay|6|Plymouth|CL|Hospital|An Angelic Physical|{{Gem}} 1260|1|L2D|308}}
 {{ShipDisplay|5|Duncan|BC||'''Construction'''}}
+{{ShipDisplay|5|Duncan|BC|Bunny|Bunny Spy on the Trail of Secrets|{{Gem}} 1050|1|DYN|608}}
+{{ShipDisplay|5|Duncan|BC|BunnyASMR|Bunny Spy on the Trail of Secrets||1|DYN|608}}
 {{ShipDisplay|4|Fubuki|DD||'''Construction'''}}
 {{ShipDisplay|4|Fubuki|DD|School|5 Minutes Till I'm Late|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Fubuki|DD|Atre|Mascot Bucky||1}}
@@ -1164,7 +1167,7 @@
 {{ShipDisplay|2|Aoba|CA||'''Construction'''}}
 {{ShipDisplay|2|Kinugasa|CA||'''Construction'''}}
 {{ShipDisplay|5|Chikuma|CA||'''Construction'''}}
-{{ShipDisplay|5|Chikuma|CA|Bunny|Premium Prize on the Table|{{Gem}} 880|1||608}}
+{{ShipDisplay|5|Chikuma|CA|Bunny|Premium Prize on the Table|{{Gem}} 880|||608}}
 {{ShipDisplay|3|Myoukou|CA||'''Construction'''}}
 {{ShipDisplay|3|Nachi|CA||'''Construction'''}}
 {{ShipDisplay|3|Nachi|CA|Kai|Nachi (Retrofit)||1}}
@@ -1355,7 +1358,7 @@
 {{ShipDisplay|6|Shinano|CV|Party|Dreams of the Hazy Moon|{{Gem}} 900|||135}}
 {{ShipDisplay|6|Shinano|CV|RaceQueen|Moonlit Chrome|{{Gem}} 1200||L2D|132}}
 {{ShipDisplay|6|Shinano|CV|Summer|Dreamy White Sands|{{Gem}} 1180||L2D|133}}
-{{ShipDisplay|6|Shinano|CV|Bunny|Visions of Fantasy|{{Gem}} 1180|1|L2D|608}}
+{{ShipDisplay|6|Shinano|CV|Bunny|Visions of Fantasy|{{Gem}} 1180||L2D|608}}
 {{ShipDisplay|6|Shinano|CV|Spring|Embrace Upon A Melted Dream|{{Gem}} 1100|1|L2D}}
 {{ShipDisplay|6|Shinano|CV|Wedding|Vow of Blossoms and Dreams||1||322}}
 {{ShipDisplay|4|Akagi-chan|CV||'''Construction'''}}
@@ -1443,9 +1446,10 @@
 {{ShipDisplay|5|Shimanto|CL|Summer|The Relaxing Dragon God|{{Gem}} 1680|1|DUAL}}
 {{ShipDisplay|5|Shimanto|CL|SummerForm2|The Relaxing Dragon God||1|DUAL|191}}
 {{ShipDisplay|5|Daisen|BB||'''Construction'''}}
-{{ShipDisplay|5|Daisen|BB|Bunny|Bunny Priestess in Prayer|{{Gem}} 980|1|DYN|160}}
+{{ShipDisplay|5|Daisen|BB|Bunny|Bunny Priestess in Prayer|{{Gem}} 980||DYN|160}}
 {{ShipDisplay|5|Daisen|BB|RPG|Angel in the Devil's Mirror?|{{Gem}} 880|1||177}}
 {{ShipDisplay|5|Takahashi|CL||'''Construction'''}}
+{{ShipDisplay|5|Takahashi|CL|Bunny|A Toast Under the Dancing Shadows|{{Gem}} 980|1|DYN|608}}
 {{ShipDisplay|4|Z1|DD||'''Construction'''}}
 {{ShipDisplay|4|Z1|DD|School|"Rebellious" Top Student|{{Gem}} 780|||103}}
 {{ShipDisplay|4|Z1|DD|Kai|Z1 (Retrofit)||1}}
@@ -1538,7 +1542,7 @@
 {{ShipDisplay|4|Elbing|CL|Spring|Beauty Beneath the Spring Limelight|{{Gem}} 800|||152}}
 {{ShipDisplay|5|Regensburg|CL||'''Construction'''}}
 {{ShipDisplay|5|Regensburg|CL|Summer|Dark Dragon, Brilliant Beach|{{Gem}} 1180||L2D|168}}
-{{ShipDisplay|5|Regensburg|CL|Bunny|The Dark Dragon's Dungeon|{{Gem}} 880|1||154}}
+{{ShipDisplay|5|Regensburg|CL|Bunny|The Dark Dragon's Dungeon|{{Gem}} 880|||154}}
 {{ShipDisplay|5|Duisburg|CL||'''Construction'''}}
 {{ShipDisplay|5|Duisburg|CL|Bunny|Endurance Training (Gone Wrong)|{{Gem}} 980||DYN|145}}
 {{ShipDisplay|4|Admiral Hipper|CA||'''Construction'''}}
@@ -1740,6 +1744,7 @@
 {{ShipDisplay|6|Mecklenburg|BB||'''Construction'''}}
 {{ShipDisplay|6|Mecklenburg|BB|Maid|Branding Witchcraft|{{Gem}} 1260|1|L2D|156}}
 {{ShipDisplay|6|Max Immelmann|CV||'''Construction'''}}
+{{ShipDisplay|6|Max Immelmann|CV|Bunny|Treasure-Guarding Dragon|{{Gem}} 1260|1|L2D|145}}
 {{ShipDisplay|4|An Shan|DD||'''Construction'''}}
 {{ShipDisplay|4|An Shan|DD|School|Setting Sun, Hearts as One|{{Gem}} 780|||108}}
 {{ShipDisplay|4|An Shan|DD|Kai|An Shan (Retrofit)||1}}
@@ -1931,7 +1936,7 @@
 {{ShipDisplay|5|Marco Polo|BB|Maid|The Queen of Hearts|{{Gem}} 880|||145}}
 {{ShipDisplay|5|Marco Polo|BB|Theme Park|Ambitious Showcase|{{Gem}} 980|1|DYN|665}}
 {{ShipDisplay|6|Napoli|CA||'''Construction'''}}
-{{ShipDisplay|6|Napoli|CA|Bunny|Dreamy Night|{{Gem}} 1180|1|L2D|145}}
+{{ShipDisplay|6|Napoli|CA|Bunny|Dreamy Night|{{Gem}} 1180||L2D|145}}
 {{ShipDisplay|6|Napoli|CA|Hospital|Lost White Bird|{{Gem}} 1180|1|L2D|138}}
 {{ShipDisplay|5|Vittorio Cuniberti|DD||'''Construction'''}}
 {{ShipDisplay|5|Vittorio Cuniberti|DD|Maid|On the Habits of Cats|{{Gem}} 880|1||185}}
@@ -2045,7 +2050,7 @@
 {{ShipDisplay|5|Chkalov|CV||'''Construction'''}}
 {{ShipDisplay|5|Chkalov|CV|Summer|Seaside Sunset|{{Gem}} 880|||164}}
 {{ShipDisplay|6|Admiral Nakhimov|CV||'''Construction'''}}
-{{ShipDisplay|6|Admiral Nakhimov|CV|Bunny|First Time in the Limelight|{{Gem}} 1180|1|L2D|150}}
+{{ShipDisplay|6|Admiral Nakhimov|CV|Bunny|First Time in the Limelight|{{Gem}} 1180||L2D|150}}
 {{ShipDisplay|6|Admiral Nakhimov|CV|Casual|A Fresh, Green Day||1|L2D|307}}
 {{ShipDisplay|6|Admiral Nakhimov|CV|RaceQueen|Cheerleading Mechanic?|{{Gem}} 980|1|L2D|186}}
 {{ShipDisplay|5|Dmitri Donskoi|CL||'''Construction'''}}
@@ -2113,6 +2118,8 @@
 {{ShipDisplay|6|Alsace|BB||'''Construction'''}}
 {{ShipDisplay|6|Alsace|BB|Summer|Heat-Beating Summer Sacrament|{{Gem}} 1180|1|L2D|539}}
 {{ShipDisplay|6|Alsace|BB|Ninja|Tipsy Oni on a Sacred Night|{{Gem}} 1180|1|L2D|142}}
+{{ShipDisplay|6|Alsace|BB|Bunny|Hands Bound, Fantasy Unbound|{{Gem}} 1680|1|DUAL|663}}
+{{ShipDisplay|6|Alsace|BB|BunnyForm2|Hands Bound, Fantasy Unbound||1|DUAL|663}}
 {{ShipDisplay|6|Normandie|BB||'''Construction'''}}
 {{ShipDisplay|6|Normandie|BB|Bunny|Who Shall be Conquered Tonight?|{{Gem}} 1260|1|L2D|607}}
 {{ShipDisplay|5|Bois Belleau|CVL||'''Construction'''}}
@@ -2141,8 +2148,9 @@
 {{ShipDisplay|6|Brest|CB|Summer|Marine Muse|{{Gem}} 1180||L2D|164}}
 {{ShipDisplay|6|Brest|CB|Spring|Moonlit Night's Spring Vista|{{Gem}} 1200|1|L2D|144}}
 {{ShipDisplay|5|Bayard|CL||'''Construction'''}}
-{{ShipDisplay|5|Bayard|CL|Bunny|The Most Treacherous Trial|{{Gem}} 880|1||608}}
+{{ShipDisplay|5|Bayard|CL|Bunny|The Most Treacherous Trial|{{Gem}} 880|||608}}
 {{ShipDisplay|5|Orage|DD||'''Construction'''}}
+{{ShipDisplay|5|Orage|DD|Bunny|Somebunny's Secret Spot|{{Gem}} 980|1|L2D|193}}
 {{ShipDisplay||Königsberg|CL|UI|Königsberg||1}}
 {{ShipDisplay||Karlsruhe|CL}}
 {{ShipDisplay||Köln|CL|UI|Köln||1}}
@@ -2606,6 +2614,7 @@
 {{ShipDisplay|6|Gouden Leeuw|CA||'''Construction'''}}
 {{ShipDisplay|6|Gouden Leeuw|CA|Maid|An Intimate Cleaning|{{Gem}} 1260|1|L2D|116}}
 {{ShipDisplay|6|Valparaíso|BB||'''Construction'''}}
+{{ShipDisplay|6|Valparaíso|BB|Maid|Customer Hogger|{{Gem}} 1260|1|L2D|663}}
 {{ShipDisplay|5|Royal Fortune|IXs||'''Construction'''}}
 {{ShipDisplay|5|Royal Fortune|IXs|Halloween|Treats from the Deep|{{Gem}} 880|||156}}
 {{ShipDisplay|5|Royal Fortune|IXs|Summer|Eyes on the Prize|{{Gem}} 980||DYN|168}}

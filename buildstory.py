@@ -658,22 +658,23 @@ if 0: # testing
     get_groupids_by_painting('TB')
     get_groupids_by_painting('linghangyuan')
 
-def get_story_by_bg(bgName):
+def get_story_by(bgName=None, memoryiconName=None):
     sids = []
-    for sid in book['story']['EN']:
-        story = book['story']['EN'][sid]
-        if 'scripts' in story:
-            for chapter in story['scripts']:
-                if 'bgName' in chapter:
-                    bg = chapter['bgName']
-                    if bgName in bg:
-                        sids.append(story['id'])
-                        break
+    if bgName:
+        for sid in book['story']['EN']:
+            story = book['story']['EN'][sid]
+            if 'scripts' in story:
+                for chapter in story['scripts']:
+                    if 'bgName' in chapter:
+                        bg = chapter['bgName']
+                        if bgName in bg:
+                            sids.append(story['id'])
+                            break
     mids = []
     for mid in book['memory']['EN']:
         if not mid.isdigit():
             continue
-        if book['memory']['EN'][mid]['story'] in sids:
+        if book['memory']['EN'][mid]['story'] in sids or memoryiconName in book['memory']['EN'][mid]['icon']:
             mids.append(int(mid))
     titles = set()
     for gid in book['group']['EN']:
@@ -684,7 +685,7 @@ def get_story_by_bg(bgName):
                 titles.add(book['group']['EN'][gid]['title'])
     for title in titles:
         print(title)
-# get_story_by_bg('tianqiong')
+# get_story_by('tianqiong')
 
 if __name__ == '__main__':
     parser = ArgumentParser()
@@ -693,6 +694,7 @@ if __name__ == '__main__':
     parser.add_argument('-i', '--index', type=int, default=0, help='index of results to output')
     parser.add_argument('-p', '--painting', default='', help='get story ids by sprite name')
     parser.add_argument('-b', '--background', default='', help='get story titles by background name')
+    parser.add_argument('-f', '--folder', default='', help='get story titles by folder name')
     args = parser.parse_args()
     if args.download:
         import buildskinname
@@ -709,4 +711,6 @@ if __name__ == '__main__':
     if args.painting:
         get_groupids_by_painting(args.painting)
     if args.background:
-        get_story_by_bg(args.background)
+        get_story_by(bgName=args.background)
+    if args.folder:
+        get_story_by(memoryiconName=args.folder)

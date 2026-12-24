@@ -41,7 +41,8 @@ python -m buildskinname -l <LANGUAGE> # build list in CN or JP (kinda janky; use
 python -m buildstory -t <TITLE> # build story tables for matching title
 python -m buildstory -t <TITLE> -i 1 # build story tables for matching title and result index
 python -m buildstory -p <CHARACTER> # get story titles containing sprites of matching characters
-python -m buildstory -p <BGNAME> # get story titles containing specified backgrounds
+python -m buildstory -b <BGNAME> # get story titles containing specified backgrounds
+python -m buildstory -f <ICONNAME> # get story titles containing specified memoryicon name
 
 python -m buildstoryvoice # build list of voice audio files used within stories
 
